@@ -1,0 +1,28 @@
+﻿using Masar.Shared.EnumsUser;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Masar.Shared.UserModel
+{
+    public class UserDTO
+    {
+        public string FullName { get; set; } = default!;
+        public string Email { get; set; } = default!;
+        public string Phone { get; set; } = default!;
+        public string Password { get; set; }= default!;
+        public string DriverName { get; set; } = default!;
+        public string CarModel { get; set; } = default!;
+        public string RateDriver { get; set; }= default!;
+
+        public Vision_Level Vision_Level { get; set; }
+        public SurfacePreference SurfacePreference { get; set; }
+        public Hearing_Level Hearing_Level { get; set; }
+        public MobilityMode MobilityMode { get; set; }
+        public SlopeTolerance SlopeTolerance { get; set; }
+        public LightingPreference LightingPreference { get; set; }
+
+    }
+}

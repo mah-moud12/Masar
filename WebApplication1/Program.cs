@@ -1,0 +1,94 @@
+using Masar.Domain.Contract;
+using Masar.Domain.Entities.Idenity;
+using Masar.Persistence.Data.DbContexts;
+using Masar.Persistence.Data.IdentityData;
+using Masar.Persistence.IdentityData.DataSeeding;
+using Masar.Persistence.Repostories;
+using Masar.Services;
+using Masar.Services.MappingProfile;
+using Masar.Services_Abstraction;
+using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using StackExchange.Redis;
+using WebApplication1.ExceptionHandler;
+using WebApplication1.Extensions;
+
+namespace WebApplication1
+{
+    public class Program
+    {
+        public static async Task Main(string[] args)
+        {
+            var builder = WebApplication.CreateBuilder(args);
+
+            #region Add services to the container.
+
+            builder.Services.AddControllers();
+            // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
+            builder.Services.AddEndpointsApiExplorer();
+            builder.Services.AddSwaggerGen();
+            builder.Services.AddDbContext<MasarDbContext>(option =>
+            {
+                option.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
+            });
+            builder.Services.AddScoped<IUnitOfWork, UnitOfWork>();
+            builder.Services.AddScoped<IUserServices, UserServices>();
+            builder.Services.AddScoped<IDriverServices, DriverServices>();
+            builder.Services.AddScoped<ICacheRepository, CacheRepository>();
+            builder.Services.AddScoped<ICacheServices, CacheServices>();
+            builder.Services.AddAutoMapper(X => X.AddProfile<MapperUser>());
+            builder.Services.AddAutoMapper(X => X.AddProfile<MapperDriver>());
+            builder.Services.AddScoped<IDataIntializer, DataIntializer>();
+            builder.Services.AddScoped<INotificationRepository, NotificationRepository>();
+            builder.Services.AddScoped<INotificationService, NotificationService>();
+            builder.Services.AddScoped<Masar.Services_Abstraction.IAuthenticationService, Masar.Services.AuthenticationService>();
+            //builder.Services.AddScoped<, AuthenticationService>();
+
+            builder.Services.AddIdentityCore<ApplicationUser>()
+                .AddRoles<IdentityRole>()
+                .AddEntityFrameworkStores<StoreIdentityDbContext>();
+
+            builder.Services.AddSingleton<IConnectionMultiplexer>(sp =>
+            {
+                return ConnectionMultiplexer.Connect(builder.Configuration.GetConnectionString("Redis")!);
+            });
+            builder.Services.AddDbContext<StoreIdentityDbContext>(opt =>
+            {
+                opt.UseSqlServer(builder.Configuration.GetConnectionString("IdentityConnection"));
+            });
+            #endregion
+
+            var app = builder.Build();
+            #region DataSeed - Apply Migrations
+
+            await app.MigrateDatabaseAsync();
+            await app.SeedDatabaseAsync();
+
+            #endregion
+
+            app.UseMiddleware<GlobalExceptionHandler>();
+
+            #region Configure the HTTP request pipeline.
+            if (app.Environment.IsDevelopment())
+            {
+                app.UseSwagger();
+                app.UseSwaggerUI();
+            }
+
+            app.UseHttpsRedirection();
+
+            app.UseStaticFiles();
+
+            app.UseAuthentication();
+
+            app.UseAuthorization();
+
+            app.MapControllers();
+
+            #endregion
+
+            await app.RunAsync();
+        }
+    }
+}

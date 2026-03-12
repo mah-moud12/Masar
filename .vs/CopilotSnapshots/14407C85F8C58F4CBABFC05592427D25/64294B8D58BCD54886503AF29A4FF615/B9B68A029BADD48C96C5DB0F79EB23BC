@@ -1,0 +1,101 @@
+﻿using AutoMapper;
+using Masar.Domain.Contract;
+using Masar.Domain.Entities;
+using Masar.Services_Abstraction;
+using Masar.Shared.UserModel;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Masar.Services
+{
+    internal class UserServices : IUserServices
+    {
+        private readonly IUnitOfWork _unitOfWork;
+        private readonly IMapper _mapper;
+
+        public UserServices(IUnitOfWork unitOfWork,IMapper mapper)
+        {
+            _unitOfWork = unitOfWork;
+            _mapper = mapper;
+        }
+        public async Task<IEnumerable<UserDTO>> GetAllUserAsync()
+        {
+            var users =  await _unitOfWork.GetGenericRepository<EndUser, int>().GetAllAsync();
+            if(users is not null)
+            {
+                return _mapper.Map<IEnumerable<EndUser>, IEnumerable<UserDTO>>(users);
+            }
+            else 
+                return Enumerable.Empty<UserDTO>();
+        }
+        public async Task<bool> AddUserAsync(UserDTO userDTO)
+        {
+            try
+            {
+                var isEmailExist = await _unitOfWork.GetGenericRepository<EndUser, int>().GetAllAsync(u => u.Email == userDTO.Email);
+                var isPhoneExist = await _unitOfWork.GetGenericRepository<EndUser, int>().GetAllAsync(u => u.Phone == userDTO.Phone);
+                if (isEmailExist.Any() || isPhoneExist.Any())
+                    return false;
+                else
+                {
+                    var user = _mapper.Map<UserDTO, EndUser>(userDTO);
+                    await _unitOfWork.GetGenericRepository<EndUser, int>().AddAsync(user);
+
+                    return await _unitOfWork.SaveChangesAsync() > 0;
+                }
+            }
+            catch
+            {
+                return false;
+            }
+        }
+        public async Task<UserDTO?> GetUserDetailsAsync(int id)
+        {
+            var user = await _unitOfWork.GetGenericRepository<EndUser, int>().GetByIdAsync(id);
+            if (user is not null)
+            {
+                return _mapper.Map<EndUser, UserDTO>(user);
+            }
+            else 
+                return null;
+        }
+        public async Task<UserDTO?> GetUserTOUpdate(int id)
+        {
+            var user =  await _unitOfWork.GetGenericRepository<EndUser, int>().GetByIdAsync(id);
+            if (user is not null)
+            {
+                return _mapper.Map<EndUser, UserDTO>(user);
+            }
+            else
+                return null;
+        }
+        public async Task<bool> UpdateUser(int id, UserUpdateViewModelDTO userUpdateView)
+        {
+            if(userUpdateView is not null)
+            {
+                var user = await _unitOfWork.GetGenericRepository<EndUser,int>().GetByIdAsync(id);
+                if(user is not null)
+                {
+                    user.FullName = userUpdateView.FullName;
+                    user.Email = userUpdateView.Email;  
+                    user.Phone = userUpdateView.Phone;  
+                    user.DateOfBirth= userUpdateView.DateOfBirth;
+                    user.User_Emergancies = ;
+                }
+
+
+            }
+            else
+                return false;
+
+        }
+
+        public bool DeleteUser(int id)
+        {
+            throw new NotImplementedException();
+        }
+    }
+}

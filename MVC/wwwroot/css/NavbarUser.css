@@ -1,0 +1,321 @@
+﻿/* ======================= Global Styles ======================= */
+:root {
+    --brand: #2e8b57; /* Masar Green */
+    --brand-light: #3cb371;
+    --brand-dark: #1e5631;
+    --text-dark: #333;
+    --text-light: #fff;
+    --text-gray: #666;
+    --bg-light: #f8f9fa;
+    --bg-white: #fff;
+    /* لون خلفية خفيف مشتق من البراند للبطاقات */
+    --bg-green-tint: rgba(46, 139, 87, 0.08);
+    --shadow: 2px 4px 6px rgba(0, 0, 0, 0.1);
+    --border-color: #e0e0e0;
+    --radius: 5px;
+    --transition: all 0.3s ease;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--bg-white);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+}
+
+/* ======================= Buttons ======================= */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: var(--transition);
+    text-align: center;
+}
+
+.primary {
+    background-color: var(--bg-white);
+    color: var(--brand);
+}
+
+    .primary:hover {
+        background-color: rgba(255, 255, 255, 0.9);
+    }
+
+.light {
+    background-color: var(--brand);
+    color: var(--text-light);
+}
+
+    .light:hover {
+        background-color: var(--brand-dark);
+    }
+
+/* ======================= Header ======================= */
+.topbar {
+    background-color: var(--bg-white);
+    color: var(--brand);
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--brand);
+    gap: 8px;
+}
+
+    .brand img {
+        width: 50px;
+        height: auto;
+        vertical-align: middle;
+    }
+
+.navlinks {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+    .navlinks a {
+        color: var(--text-dark);
+        font-weight: bold;
+        padding: 8px 10px;
+        font-size: 16px;
+    }
+
+        .navlinks a:hover,
+        .navlinks a.active-link {
+            color: var(--brand);
+        }
+
+        .navlinks a.btn.light {
+            color: var(--text-light);
+            padding: 10px 20px;
+        }
+
+/* Mobile Menu */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: 0;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.mobile-panel {
+    display: none;
+    background: var(--bg-white);
+    border-top: 1px solid #eef0f2;
+    box-shadow: 0 6px 14px rgba(0,0,0,.06);
+}
+
+    .mobile-panel:not([hidden]) {
+        display: block;
+        position: absolute;
+        width: 100%;
+        left: 0;
+        top: 100%;
+        z-index: 99;
+    }
+
+.mobile-links a {
+    display: block;
+    padding: 15px 20px;
+    border-bottom: 1px solid #f2f4f7;
+    font-weight: 600;
+    color: #222;
+}
+
+    .mobile-links a:hover {
+        background: rgba(46,139,87,.06);
+        color: var(--brand);
+    }
+
+/* =========================================
+   4. Footer
+   ========================================= */
+footer {
+  background-color: #f9f9f9;
+  padding: 60px 0 20px;
+  border-top: 1px solid #eee;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-brand h3 {
+  color: var(--brand);
+  margin-bottom: 15px;
+  font-size: 1.5rem;
+}
+
+.footer-brand p {
+  color: var(--text-gray);
+  font-size: 0.9rem;
+}
+
+.footer-links h4, 
+.footer-contact h4 {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer-links a {
+  color: var(--text-gray);
+}
+
+.footer-links a:hover {
+  color: var(--brand);
+}
+
+.footer-contact li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: var(--text-gray);
+}
+
+.footer-contact img {
+  width: 18px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.social-icons img {
+  width: 20px;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.social-icons img:hover {
+  opacity: 1;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  font-size: 0.85rem;
+  color: var(--text-gray);
+}
+
+/* ===== Media Queries — تحويل الـ navbar للموبايل ===== */
+@media (min-width: 769px) {
+    .navlinks {
+        display: flex !important; /* التأكد من ظهور الروابط في الشاشات الكبيرة */
+    }
+    .menu-toggle {
+        display: none !important; /* إخفاء زر المنيو في الشاشات الكبيرة */
+    }
+    .mobile-panel {
+        display: none !important; /* إخفاء قائمة الموبايل تماماً */
+    }
+}
+
+/* تعديلات الشاشات المتوسطة والصغيرة (Tablets & Phones) */
+@media (max-width: 768px) {
+    .navlinks {
+        display: none; /* إخفاء الروابط العادية */
+    }
+
+    .menu-toggle {
+        display: block; /* إظهار زر المنيو */
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+
+    /* تحسين شكل كروت المتطلبات والمميزات */
+    .info-grid {
+        grid-template-columns: 1fr; /* جعل الكروت تحت بعضها */
+        gap: 20px;
+    }
+
+    /* تحسين الفورم */
+    .form-row {
+        grid-template-columns: 1fr; /* جعل حقول الإدخال تحت بعضها */
+    }
+
+    .form-box {
+        padding: 20px; /* تقليل الحواف لزيادة المساحة */
+    }
+
+    .join-hero h1 {
+        font-size: 1.8rem; /* تصغير الخط قليلاً ليناسب الموبايل */
+    }
+
+    /* تحسين الفوتر في الموبايل */
+    .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .footer-brand p {
+        margin: 0 auto;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
+
+/* هواتف صغيرة جداً */
+@media (max-width: 480px) {
+    .container {
+        width: 95%;
+    }
+    
+    .submit-btn {
+        padding: 12px;
+    }
+}

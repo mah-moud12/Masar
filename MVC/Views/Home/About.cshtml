@@ -1,0 +1,341 @@
+﻿
+@{
+    ViewData["Title"] = "Masar About";
+}
+<style>
+
+    .head {
+        padding: 40px 0;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    /* الكارد الأبيض */
+    .container1 {
+        max-width: 900px;
+        margin: 20px auto;
+        background: var(--bg-white);
+        border-radius: 10px;
+        padding: 30px 40px;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+        border: 1px solid #e4e6ea;
+    }
+
+    .about-container1-title {
+        color: var(--brand);
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 6px;
+    }
+
+    /* آخر سطر باللون الأخضر و بولد */
+    .about-highlight {
+        margin-top: 10px;
+        font-weight: 600;
+        color: var(--brand);
+    }
+
+    .container2 {
+        max-width: 1400px;
+        margin: 40px auto;
+    }
+
+    /* Vision & Values Section */
+    .vision-section {
+        padding: 50px 0;
+    }
+
+    .vision-title {
+        text-align: center;
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 30px;
+    }
+
+    .vision-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 24px;
+    }
+
+    .vision-card {
+        background: #fff;
+        border: 1px solid #e4e6ea;
+        padding: 28px 20px;
+        border-radius: 14px;
+        text-align: center;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+    }
+
+    .vision-icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: #e6f7ee;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 14px;
+    }
+
+        .vision-icon img {
+            width: 26px;
+            height: 26px;
+        }
+
+    .vision-card h3 {
+        font-size: 18px;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+
+    .vision-card p {
+        font-size: 14px;
+        color: #666;
+        line-height: 1.6;
+    }
+
+    .container3 {
+        max-width: 1400px;
+        margin: 40px auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    /* Common Box Style */
+    .cs-box {
+        background: #fff;
+        padding: 26px 30px;
+        border-radius: 14px;
+        border: 2px solid transparent;
+        box-shadow: 0 4px 14px rgba(0,0,0,0.05);
+    }
+
+        .cs-box h3 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .cs-box ul {
+            padding-left: 15px;
+            font-size: 15px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+            .cs-box ul li {
+                margin-bottom: 8px;
+            }
+
+    .style-disc {
+        list-style-type: disc;
+    }
+
+    .style-true {
+        list-style-type: "✓  ";
+    }
+
+    /* Red Box */
+    .cs-danger {
+        background: #fdf1f1;
+        border-color: #dbaaaa;
+    }
+
+    /* Green Box */
+    .cs-success {
+        background: #e6f7ee;
+        border-color: #86c2a3;
+    }
+
+    /* Technology Used Section */
+    .container4 {
+        padding: 50px 0;
+    }
+
+    .tech-container {
+        background: #f7f8fa;
+        padding: 45px 30px;
+        border-radius: 20px;
+        max-width: 1400px;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .tech-title {
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .tech-subtitle {
+        font-size: 15px;
+        color: #555;
+        margin-bottom: 25px;
+        max-width: 800px;
+        line-height: 1.6;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    /* Tags */
+    .tech-tags {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .tech-tag {
+        background: #e6f7ee;
+        color: #2e8b57;
+        padding: 10px 22px;
+        font-size: 14px;
+        border-radius: 25px;
+        font-weight: 500;
+        border: 1px solid #b7e2c3;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+</style>
+
+
+
+<!-- المحتوى هنا -->
+<section class="content">
+    <div class="head">
+        <h1>About Masar</h1>
+        <p>A project aimed at changing how people with special needs navigate cities</p>
+    </div>
+    <div class="container1">
+        <h3 class="about-container1-title">Masar</h3>
+
+        <p>
+            is an innovative smart application that uses artificial intelligence technologies
+            to help people with mobility or visual disabilities and the elderly navigate safely
+            and independently within cities.
+        </p>
+
+        <p>
+            We understand the challenges faced by individuals with special needs in daily
+            navigation, from lack of information about equipped infrastructure, to difficulty
+            planning safe routes, and unavailability of suitable transportation.
+        </p>
+
+        <p>
+            Through <strong>Masar</strong>, we provide a comprehensive solution that combines
+            smart route planning, advanced voice guidance, real-time obstacle alerts, and the
+            ability to book equipped transportation - all in one easy-to-use application.
+        </p>
+
+        <p class="about-highlight">
+            Our goal is to make cities more inclusive and provide everyone the opportunity to move
+            freely with dignity.
+        </p>
+    </div>
+
+    <div class="container2">
+
+        <h2 class="vision-title">Our Vision and Values</h2>
+
+        <div class="vision-grid">
+
+            <!-- Mission -->
+            <div class="vision-card">
+                <div class="vision-icon">
+                    <img src="/All Photo/icon/Mission.png" alt="Mission">
+                </div>
+                <h3>Mission</h3>
+                <p>
+                    Empowering people with disabilities to move independently and safely within cities
+                </p>
+            </div>
+
+            <!-- Vision -->
+            <div class="vision-card">
+                <div class="vision-icon">
+                    <img src="/All Photo/icon/eye.png" alt="Vision">
+                </div>
+                <h3>Vision</h3>
+                <p>
+                    An inclusive society that allows all individuals to move freely with dignity
+                </p>
+            </div>
+
+            <!-- Values -->
+            <div class="vision-card">
+                <div class="vision-icon">
+                    <img src="/All Photo/icon/heart.png" alt="Values">
+                </div>
+                <h3>Values</h3>
+                <p>
+                    Inclusivity, safety, independence, and innovation in serving the community
+                </p>
+            </div>
+
+            <!-- Target Audience -->
+            <div class="vision-card">
+                <div class="vision-icon">
+                    <img src="/All Photo/icon/users.png" alt="Target Audience">
+                </div>
+                <h3>Target Audience</h3>
+                <p>
+                    Wheelchair users, blind people, visually impaired, elderly, and caregivers
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container3">
+        <!-- Challenges Box -->
+        <div class="cs-box cs-danger">
+            <h3>Challenges</h3>
+            <ul class="style-disc">
+                <li>No dedicated navigation system for people with special needs</li>
+                <li>Lack of geographic data about equipped infrastructure</li>
+                <li>No real-time alerts for obstacles during navigation</li>
+                <li>Difficulty reporting new obstacles</li>
+                <li>Lack of integration with public transportation</li>
+            </ul>
+        </div>
+
+        <!-- Solutions Box -->
+        <div class="cs-box cs-success">
+            <h3>Solutions</h3>
+            <ul class="style-true">
+                <li>Advanced smart mobile application</li>
+                <li>Advanced map services and accurate facility identification</li>
+                <li>AI-powered instant alert system</li>
+                <li>Easy interface for reporting obstacles</li>
+                <li>Public transportation and smart device support</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container4">
+        <div class="tech-container">
+
+            <h2 class="tech-title">Technology Used</h2>
+
+            <p class="tech-subtitle">
+                We use the latest artificial intelligence, natural language processing, and computer vision technologies
+                to provide an outstanding and reliable experience
+            </p>
+
+            <div class="tech-tags">
+
+                <span class="tech-tag">Artificial Intelligence</span>
+                <span class="tech-tag">Computer Vision</span>
+                <span class="tech-tag">Natural Language Processing</span>
+                <span class="tech-tag">Real-time Analytics</span>
+                <span class="tech-tag">Cloud Computing</span>
+                <span class="tech-tag">Mobile Development</span>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>

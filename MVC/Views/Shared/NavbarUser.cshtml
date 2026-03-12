@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - MVC</title>
+    @* <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" /> *@
+    <link rel="stylesheet" href="~/css/NavbarUser.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/wwwroot/css/NavbarUser.css" asp-append-version="true" />
+</head>
+<body>
+    @* Top navigation partial (keeps layout clean) *@
+    <header class="topbar">
+        <div class="container nav">
+            <div class="brand">
+                <img src="~/images/logo/logo.png" alt="logo" />
+                <span class="dot">Masar</span>
+            </div>
+
+            <nav class="navlinks" aria-label="Primary">
+                <a asp-controller="Home" asp-action="Index">Home</a>
+                <a asp-controller="Home" asp-action="Feature">Features</a>
+                <a asp-controller="Home" asp-action="About">About</a>
+                <a asp-controller="Home" asp-action="Download">Download</a>
+                <a asp-controller="JoinAsDriver" asp-action="ShowForm">Join as Driver</a>
+                <a asp-controller="Contact" asp-action="ShowContect">Contact</a>
+            </nav>
+
+            <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3 6h18M3 12h18M3 18h18" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="mobile-panel" hidden>
+            <nav aria-label="Mobile" class="mobile-links">
+                <a asp-controller="Home" asp-action="Index">Home</a>
+                <a asp-controller="Features" asp-action="Index">Features</a>
+                <a asp-controller="Home" asp-action="About">About</a>
+                <a asp-controller="Download" asp-action="Index">Download</a>
+                <a asp-controller="Users" asp-action="Index">Users</a>
+                <a asp-controller="Contact" asp-action="Index">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+
+    @* ------------------------------------ *@
+            @RenderBody()
+    @* ------------------------------------ *@
+
+
+    <footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>Masar</h3>
+                <p>A smart app helping people with disabilities navigate safely and independently within cities</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a asp-controller="Home" asp-action="Index">Home</a></li>
+                    <li><a asp-controller="Features" asp-action="Index">Features</a></li>
+                    <li><a asp-controller="Home" asp-action="About">About</a></li>
+                    <li><a asp-controller="Download" asp-action="Index">Download</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a asp-controller="Contact" asp-action="Index">Contact Us</a></li>
+                    <li><a asp-controller="Users" asp-action="Create">Join as Driver</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms &amp; Conditions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact" id="contact">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li><img src="~/images/icon/email.png" alt="Email" /> info@masar.com</li>
+                    <li><img src="~/images/icon/phone.png" alt="Phone" /> +123 456 7890</li>
+                    <li><img src="~/images/icon/location.png" alt="Location" /> Cairo, Egypt</li>
+                    <li class="social-icons">
+                        <a href="#"><img src="~/images/icon/Facebook.png" alt="Facebook" /></a>
+                        <a href="#"><img src="~/images/icon/twitter.png" alt="twitter" /></a>
+                        <a href="#"><img src="~/images/icon/Instagram.png" alt="Instagram" /></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; @DateTime.UtcNow.Year Masar. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    @* <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script> *@
+    <script src="~/wwwroot/js/NavbarUser.js" asp-append-version="true"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

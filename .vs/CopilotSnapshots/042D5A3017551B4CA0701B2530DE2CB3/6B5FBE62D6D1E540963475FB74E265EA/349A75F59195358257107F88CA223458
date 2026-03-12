@@ -1,0 +1,86 @@
+﻿using Masar.Services_Abstraction;
+using Masar.Shared.DriverModel;
+using Microsoft.AspNetCore.Mvc;
+
+namespace MVC.Controllers
+{
+    public class DriversController : Controller
+    {
+        private readonly IDriverServices _driverServices;
+
+        public DriversController(IDriverServices driverServices)
+        {
+            _driverServices = driverServices;
+        }
+
+        public async Task<IActionResult> Index()
+        {
+            var drivers = await _driverServices.GetAllDriverAsync();
+            return View(drivers);
+        }
+
+        public async Task<IActionResult> Details(int id)
+        {
+            if (id <= 0) return BadRequest();
+
+            var driver = await _driverServices.GetDriverDetailsAsync(id);
+            if (driver == null) return NotFound();
+            return View(driver);
+        }
+
+        public IActionResult Create()
+        {
+            return View(new DriverDTO());
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Create(DriverDTO driverDTO)
+        {
+            if (!ModelState.IsValid)
+                return View(driverDTO);
+
+            await _driverServices.AddDriverAsync(driverDTO);
+            return RedirectToAction(nameof(Index));
+        }
+
+        public async Task<IActionResult> Edit(int id)
+        {
+            if (id <= 0) return BadRequest();
+
+            var model = await _driverServices.GetDriverTOUpdateAsync(id);
+            if (model == null) return NotFound();
+            return View(model);
+        }
+
+        [HttpPost]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> Edit(int id, DriverUpdateViewModelDTO model)
+        {
+            if (id <= 0) return BadRequest();
+            if (!ModelState.IsValid) return View(model);
+
+            await _driverServices.UpdateDriverAsync(id, model);
+            return RedirectToAction(nameof(Index));
+        }
+
+        public async Task<IActionResult> Delete(int id)
+        {
+            if (id <= 0) return BadRequest();
+
+            var driver = await _driverServices.GetDriverDetailsAsync(id);
+            if (driver == null) return NotFound();
+            return View(driver);
+        }
+
+        [HttpPost, ActionName("Delete")]
+        [ValidateAntiForgeryToken]
+        public async Task<IActionResult> DeleteConfirmed(int id)
+        {
+            if (id <= 0) return BadRequest();
+
+            await _driverServices.DeleteDriverAsync(id);
+            return RedirectToAction(nameof(Index));
+        }
+    }
+}

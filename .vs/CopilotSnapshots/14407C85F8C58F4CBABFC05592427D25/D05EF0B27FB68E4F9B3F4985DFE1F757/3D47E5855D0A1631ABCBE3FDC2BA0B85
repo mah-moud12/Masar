@@ -1,0 +1,21 @@
+﻿using AutoMapper;
+using Masar.Domain.Entities;
+using Masar.Shared.UserModel;
+
+namespace Masar.Services.MappingProfile
+{
+    public class MapperUser : Profile
+    {
+        public MapperUser()
+        {
+            CreateMap<UserDTO, EndUser>()
+                .ForPath(d => d.Driver_EndUser!.Driver!.FullName, o => o.MapFrom(s => s.DriverName))
+                .ForPath(d => d.Driver_EndUser!.Driver!.Model, o => o.MapFrom(s => s.CarModel))
+                .ForPath(d => d.Driver_EndUser!.Driver!.Rating, o => o.MapFrom(s => s.RateDriver))
+                .ReverseMap()
+                .ForPath(s => s.DriverName, o => o.MapFrom(d => d.Driver_EndUser!.Driver!.FullName))
+                .ForPath(s => s.CarModel, o => o.MapFrom(d => d.Driver_EndUser!.Driver!.Model))
+                .ForPath(s => s.RateDriver, o => o.MapFrom(d => d.Driver_EndUser!.Driver!.Rating));
+        }
+    }
+}

@@ -1,0 +1,258 @@
+﻿@{
+    ViewData["Title"] = "Masar Contact";
+}
+<style>
+    /* =========================================
+       3. Contact Page Content
+       ========================================= */
+
+    /* Intro Section */
+    .contact-intro {
+        padding: 60px 0 40px;
+    }
+
+        .contact-intro h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+
+        .contact-intro p {
+            color: var(--text-gray);
+            text-align: center;
+        }
+
+    /* Contact Cards Grid */
+    .grid-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        margin-bottom: 50px;
+    }
+
+    .card {
+        background: var(--bg-white);
+        padding: 30px;
+        border-radius: var(--radius);
+        text-align: center;
+        border: 1px solid #eee;
+        box-shadow: var(--shadow);
+        transition: transform 0.3s ease;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+    .icon-box {
+        width: 55px;
+        height: 55px;
+        background: #f0fdf4;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+    }
+
+        .icon-box img {
+            width: 25px;
+            height: 25px;
+        }
+
+    .highlight {
+        color: var(--brand);
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    .sub-text {
+        font-size: 0.85rem;
+        color: var(--text-gray);
+    }
+
+    /* Message Form Section */
+    .form-section {
+        padding: 40px 0 80px;
+    }
+
+    .contact-form {
+        max-width: 800px;
+        margin: 0 auto;
+        background: var(--bg-white);
+        padding: 40px;
+        border-radius: 15px;
+        border: 1px solid #eee;
+        box-shadow: var(--shadow);
+    }
+
+        .contact-form h2 {
+            text-align: center;
+            padding-bottom: 40px;
+        }
+
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .input-group {
+        margin-bottom: 20px;
+    }
+
+        .input-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .input-group input,
+        .input-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 1rem;
+            outline: none;
+        }
+
+            .input-group input:focus,
+            .input-group textarea:focus {
+                border-color: var(--brand);
+            }
+
+    .submit-btn {
+        width: 100%;
+        padding: 15px;
+        font-size: 1.1rem;
+        margin-top: 10px;
+        border-color: white;
+    }
+
+    /* FAQ Section */
+    .faq-section {
+        padding: 80px 0;
+        background-color: #ffffff;
+    }
+
+    .faq-container {
+        max-width: 800px;
+        margin: 40px auto 0;
+    }
+
+    #cen {
+        text-align: center;
+    }
+
+    .faq-box {
+        background: var(--bg-white);
+        padding: 25px;
+        border-radius: var(--radius);
+        border: 1px solid #eee;
+        margin-bottom: 15px;
+    }
+
+        .faq-box h4 {
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        .faq-box p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+
+</style>
+
+<main>
+    <section class="contact-intro">
+        <div class="container text-center">
+            <h1>Contact Us</h1>
+            <p>We're here to answer your questions and help you anytime</p>
+        </div>
+    </section>
+
+    <section class="contact-cards">
+        <div class="container grid-cards">
+            <div class="card">
+                <div class="icon-box"><img src="~/images/icon/email.png" alt="Email"></div>
+                <h3>Email</h3>
+                <p class="highlight">info@masar.app</p>
+                <p class="sub-text">For general inquiries</p>
+            </div>
+            <div class="card">
+                <div class="icon-box"><img src="~/images/icon/phone.png" alt="Phone"></div>
+                <h3>Phone</h3>
+                <p class="highlight">+20 123 456 7890</p>
+                <p class="sub-text">Available 9 AM - 6 PM</p>
+            </div>
+            <div class="card">
+                <div class="icon-box"><img src="~/images/icon/location.png" alt="Address"></div>
+                <h3>Address</h3>
+                <p class="highlight">Cairo, Egypt</p>
+                <p class="sub-text">Headquarters</p>
+            </div>
+            <div class="card">
+                <div class="icon-box"><img src="~/images/icon/Notification.png" alt="Support"></div>
+                <h3>Technical Support</h3>
+                <p class="highlight">support@masar.app</p>
+                <p class="sub-text">For technical issues</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <div class="container">
+            <div class="contact-form">
+                <h2>Send Us a Message</h2>
+                <form>
+                    <div class="form-row">
+                        <div class="input-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Enter your name">
+                        </div>
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="Enter your email">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Subject</label>
+                        <input type="text" placeholder="What do you want to talk about?">
+                    </div>
+                    <div class="input-group">
+                        <label>Message</label>
+                        <textarea rows="5" placeholder="Enter your message"></textarea>
+                    </div>
+                    <button type="submit" class="btn light submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <h2 id="cen" class="text-center">Frequently Asked Questions</h2>
+            <div class="faq-container">
+                <div class="faq-box">
+                    <h4>How can I download the app?</h4>
+                    <p>The app is available on App Store and Google Play. You can visit the download page to get the links.</p>
+                </div>
+                <div class="faq-box">
+                    <h4>Is the app free?</h4>
+                    <p>Yes, the app is completely free for personal use.</p>
+                </div>
+                <div class="faq-box">
+                    <h4>How can I join as a driver?</h4>
+                    <p>You can apply through the "Join as Driver" page and fill out the application form.</p>
+                </div>
+                <div class="faq-box">
+                    <h4>What cities are currently available?</h4>
+                    <p>We currently operate in Cairo, Alexandria, and Giza, and plan to expand soon.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>

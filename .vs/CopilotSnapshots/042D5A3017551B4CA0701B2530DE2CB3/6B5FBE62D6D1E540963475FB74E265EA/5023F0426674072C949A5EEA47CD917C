@@ -1,0 +1,36 @@
+﻿@model IEnumerable<Masar.Shared.DriverModel.DriverDTO>
+
+@{
+    ViewData["Title"] = "Drivers";
+}
+
+<h1>Drivers</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Full Name</th>
+            <th>Model Car</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var d in Model)
+{
+        <tr>
+            <td>@d.FullName</td>
+            <td>@d.ModelCar</td>
+            <td>@d.Email</td>
+            <td>@d.Phone</td>
+            <td>
+                <a asp-action="Details" asp-route-id="@d.Id">Details</a> |
+                <a asp-action="Edit" asp-route-id="@d.Id">Edit</a> |
+                <a asp-action="Delete" asp-route-id="@d.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
+<a asp-action="Create" class="btn btn-primary">Create New</a>

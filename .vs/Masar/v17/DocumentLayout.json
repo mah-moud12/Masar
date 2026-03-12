@@ -1,0 +1,742 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Masar (2)\\Masar\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\contract\\ispecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\contract\\ispecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\entities\\liveshared.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\entities\\liveshared.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.services\\userservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|solutionrelative:masar.services\\userservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.shared\\usermodel\\createendusermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|solutionrelative:masar.shared\\usermodel\\createendusermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\entities\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\entities\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\entities\\sos_alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\entities\\sos_alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\entities\\emergencycontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\entities\\emergencycontact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\entities\\user_emergancy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\entities\\user_emergancy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\entities\\caregiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\entities\\caregiver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.shared\\usermodel\\invitecaregiverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|solutionrelative:masar.shared\\usermodel\\invitecaregiverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.services\\driverservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|solutionrelative:masar.services\\driverservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE50E4C9-2B4C-4D14-8A1B-73C57FD62429}|Masar.Persistence\\Masar.Persistence.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.persistence\\repostories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE50E4C9-2B4C-4D14-8A1B-73C57FD62429}|Masar.Persistence\\Masar.Persistence.csproj|solutionrelative:masar.persistence\\repostories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.services\\cacheservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|solutionrelative:masar.services\\cacheservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE50E4C9-2B4C-4D14-8A1B-73C57FD62429}|Masar.Persistence\\Masar.Persistence.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.persistence\\evaluatorspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE50E4C9-2B4C-4D14-8A1B-73C57FD62429}|Masar.Persistence\\Masar.Persistence.csproj|solutionrelative:masar.persistence\\evaluatorspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DFB08842-C282-4BD8-97BD-BAB28729E4F4}|Masar.Presentation\\Masar.Presentation.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.presentation\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DFB08842-C282-4BD8-97BD-BAB28729E4F4}|Masar.Presentation\\Masar.Presentation.csproj|solutionrelative:masar.presentation\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\contract\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\contract\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.services\\specifications\\basespacification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|solutionrelative:masar.services\\specifications\\basespacification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.services\\specifications\\enduserwithdriverspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|solutionrelative:masar.services\\specifications\\enduserwithdriverspecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.shared\\usermodel\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|solutionrelative:masar.shared\\usermodel\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\entities\\enduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\entities\\enduser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.services\\mappingprofile\\mapperuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5896CA99-C11D-49DE-ACD0-A1A04B933030}|Masar.Services\\Masar.Services.csproj|solutionrelative:masar.services\\mappingprofile\\mapperuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE50E4C9-2B4C-4D14-8A1B-73C57FD62429}|Masar.Persistence\\Masar.Persistence.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.persistence\\masar.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE50E4C9-2B4C-4D14-8A1B-73C57FD62429}|Masar.Persistence\\Masar.Persistence.csproj|solutionrelative:masar.persistence\\masar.persistence.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.shared\\usermodel\\userupdateviewmodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|solutionrelative:masar.shared\\usermodel\\userupdateviewmodeldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CBADB47-924D-4ED0-B79E-2C92E913BCD5}|Masar.Services Abstraction\\Masar.Services Abstraction.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.services abstraction\\icaregiverservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CBADB47-924D-4ED0-B79E-2C92E913BCD5}|Masar.Services Abstraction\\Masar.Services Abstraction.csproj|solutionrelative:masar.services abstraction\\icaregiverservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\caregiverrelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\caregiverrelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.shared\\enumsuser\\slopetolerance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|solutionrelative:masar.shared\\enumsuser\\slopetolerance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\vehicletype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\surfacepreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\surfacepreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\sos_status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\sos_status.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\slopetolerance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\slopetolerance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\severitylevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\severitylevel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\notificationtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\mobilitymode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\mobilitymode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\lightingpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\lightingpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\hearing_level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\hearing_level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\entities\\caregiver_alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\entities\\caregiver_alert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.shared\\caregivermodel\\caregiverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|solutionrelative:masar.shared\\caregivermodel\\caregiverdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.shared\\enumsuser\\accountstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|solutionrelative:masar.shared\\enumsuser\\accountstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.domain\\enums\\accountstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{611C37B7-E5C8-4945-988F-FD230B3294B0}|Masar.Domain\\Masar.Domain.csproj|solutionrelative:masar.domain\\enums\\accountstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|d:\\masar (2)\\masar\\webapplication1\\masar.shared\\enumsuser\\lightingpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84983EC2-C4AE-4B65-8F3A-46754B7E7810}|Masar.Shared\\Masar.Shared.csproj|solutionrelative:masar.shared\\enumsuser\\lightingpreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55E789FB-CAB8-4EEE-91A5-92DA225197FF}|MVC\\MVC.csproj|d:\\masar (2)\\masar\\webapplication1\\mvc\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55E789FB-CAB8-4EEE-91A5-92DA225197FF}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\contactcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Report.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\Report.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Entities\\Report.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\Report.cs",
+              "RelativeToolTip": "Masar.Domain\\Entities\\Report.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAiwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T03:20:15.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserServices.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\UserServices.cs",
+              "RelativeDocumentMoniker": "Masar.Services\\UserServices.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\UserServices.cs",
+              "RelativeToolTip": "Masar.Services\\UserServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:17:39.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateEndUserModel.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\UserModel\\CreateEndUserModel.cs",
+              "RelativeDocumentMoniker": "Masar.Shared\\UserModel\\CreateEndUserModel.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\UserModel\\CreateEndUserModel.cs",
+              "RelativeToolTip": "Masar.Shared\\UserModel\\CreateEndUserModel.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA/wBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:10:30.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Caregiver.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\Caregiver.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Entities\\Caregiver.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\Caregiver.cs",
+              "RelativeToolTip": "Masar.Domain\\Entities\\Caregiver.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:21:14.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmergencyContact.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\EmergencyContact.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Entities\\EmergencyContact.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\EmergencyContact.cs",
+              "RelativeToolTip": "Masar.Domain\\Entities\\EmergencyContact.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:32:47.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User_Emergancy.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\User_Emergancy.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Entities\\User_Emergancy.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\User_Emergancy.cs",
+              "RelativeToolTip": "Masar.Domain\\Entities\\User_Emergancy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:52:39.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LiveShared.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\LiveShared.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Entities\\LiveShared.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\LiveShared.cs",
+              "RelativeToolTip": "Masar.Domain\\Entities\\LiveShared.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:29:35.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ISpecification.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Contract\\ISpecification.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Contract\\ISpecification.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Contract\\ISpecification.cs",
+              "RelativeToolTip": "Masar.Domain\\Contract\\ISpecification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:58:31.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InviteCaregiverDTO.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\UserModel\\InviteCaregiverDTO.cs",
+              "RelativeDocumentMoniker": "Masar.Shared\\UserModel\\InviteCaregiverDTO.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\UserModel\\InviteCaregiverDTO.cs",
+              "RelativeToolTip": "Masar.Shared\\UserModel\\InviteCaregiverDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:09:12.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SOS_Alert.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\SOS_Alert.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Entities\\SOS_Alert.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\SOS_Alert.cs",
+              "RelativeToolTip": "Masar.Domain\\Entities\\SOS_Alert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:28:37.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DriverServices.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\DriverServices.cs",
+              "RelativeDocumentMoniker": "Masar.Services\\DriverServices.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\DriverServices.cs",
+              "RelativeToolTip": "Masar.Services\\DriverServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:28:33.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Persistence\\Repostories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "Masar.Persistence\\Repostories\\GenericRepository.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Persistence\\Repostories\\GenericRepository.cs",
+              "RelativeToolTip": "Masar.Persistence\\Repostories\\GenericRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T01:19:28.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CacheServices.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\CacheServices.cs",
+              "RelativeDocumentMoniker": "Masar.Services\\CacheServices.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\CacheServices.cs",
+              "RelativeToolTip": "Masar.Services\\CacheServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T02:19:41.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EvaluatorSpecification.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Persistence\\EvaluatorSpecification.cs",
+              "RelativeDocumentMoniker": "Masar.Persistence\\EvaluatorSpecification.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Persistence\\EvaluatorSpecification.cs",
+              "RelativeToolTip": "Masar.Persistence\\EvaluatorSpecification.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T01:11:02.466Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Presentation\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Masar.Presentation\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Presentation\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Masar.Presentation\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T01:29:37.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Contract\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Contract\\IGenericRepository.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Contract\\IGenericRepository.cs",
+              "RelativeToolTip": "Masar.Domain\\Contract\\IGenericRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T01:05:11.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BaseSpacification.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\Specifications\\BaseSpacification.cs",
+              "RelativeDocumentMoniker": "Masar.Services\\Specifications\\BaseSpacification.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\Specifications\\BaseSpacification.cs",
+              "RelativeToolTip": "Masar.Services\\Specifications\\BaseSpacification.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:58:44.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EndUserWithDriverSpecification.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\Specifications\\EndUserWithDriverSpecification.cs",
+              "RelativeDocumentMoniker": "Masar.Services\\Specifications\\EndUserWithDriverSpecification.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\Specifications\\EndUserWithDriverSpecification.cs",
+              "RelativeToolTip": "Masar.Services\\Specifications\\EndUserWithDriverSpecification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:59:35.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserDTO.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\UserModel\\UserDTO.cs",
+              "RelativeDocumentMoniker": "Masar.Shared\\UserModel\\UserDTO.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\UserModel\\UserDTO.cs",
+              "RelativeToolTip": "Masar.Shared\\UserModel\\UserDTO.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA7wBQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:47:45.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EndUser.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\EndUser.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Entities\\EndUser.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\EndUser.cs",
+              "RelativeToolTip": "Masar.Domain\\Entities\\EndUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:13:11.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MapperUser.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\MappingProfile\\MapperUser.cs",
+              "RelativeDocumentMoniker": "Masar.Services\\MappingProfile\\MapperUser.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\MappingProfile\\MapperUser.cs",
+              "RelativeToolTip": "Masar.Services\\MappingProfile\\MapperUser.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwB4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:23:04.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Masar.Persistence.csproj",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Persistence\\Masar.Persistence.csproj",
+              "RelativeDocumentMoniker": "Masar.Persistence\\Masar.Persistence.csproj",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Persistence\\Masar.Persistence.csproj",
+              "RelativeToolTip": "Masar.Persistence\\Masar.Persistence.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-01T01:10:33.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UserUpdateViewModelDTO.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\UserModel\\UserUpdateViewModelDTO.cs",
+              "RelativeDocumentMoniker": "Masar.Shared\\UserModel\\UserUpdateViewModelDTO.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\UserModel\\UserUpdateViewModelDTO.cs",
+              "RelativeToolTip": "Masar.Shared\\UserModel\\UserUpdateViewModelDTO.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:51:42.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Entities\\User.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Masar.Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:29:18.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICaregiverServices.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services Abstraction\\ICaregiverServices.cs",
+              "RelativeDocumentMoniker": "Masar.Services Abstraction\\ICaregiverServices.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Services Abstraction\\ICaregiverServices.cs",
+              "RelativeToolTip": "Masar.Services Abstraction\\ICaregiverServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:45:20.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CaregiverRelation.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\CaregiverRelation.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\CaregiverRelation.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\CaregiverRelation.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\CaregiverRelation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T00:01:36.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "SlopeTolerance.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\EnumsUser\\SlopeTolerance.cs",
+              "RelativeDocumentMoniker": "Masar.Shared\\EnumsUser\\SlopeTolerance.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\EnumsUser\\SlopeTolerance.cs",
+              "RelativeToolTip": "Masar.Shared\\EnumsUser\\SlopeTolerance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:57:18.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "VehicleType.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\VehicleType.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\VehicleType.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\VehicleType.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\VehicleType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:30:23.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "SurfacePreference.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\SurfacePreference.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\SurfacePreference.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\SurfacePreference.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\SurfacePreference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:30:18.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SOS_Status.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\SOS_Status.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\SOS_Status.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\SOS_Status.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\SOS_Status.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:30:19.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SeverityLevel.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\SeverityLevel.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\SeverityLevel.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\SeverityLevel.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\SeverityLevel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:30:07.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Role.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\Role.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\Role.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\Role.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:30:14.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "NotificationType.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\NotificationType.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\NotificationType.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\NotificationType.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\NotificationType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:30:12.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "MobilityMode.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\MobilityMode.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\MobilityMode.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\MobilityMode.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\MobilityMode.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:30:11.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "LightingPreference.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\LightingPreference.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\LightingPreference.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\LightingPreference.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\LightingPreference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:30:10.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SlopeTolerance.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\SlopeTolerance.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\SlopeTolerance.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\SlopeTolerance.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\SlopeTolerance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T23:30:05.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AccountStatus.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\EnumsUser\\AccountStatus.cs",
+              "RelativeDocumentMoniker": "Masar.Shared\\EnumsUser\\AccountStatus.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\EnumsUser\\AccountStatus.cs",
+              "RelativeToolTip": "Masar.Shared\\EnumsUser\\AccountStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:54:28.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Hearing_Level.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\Hearing_Level.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\Hearing_Level.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\Hearing_Level.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\Hearing_Level.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:52:49.925Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CaregiverDTO.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\CaregiverModel\\CaregiverDTO.cs",
+              "RelativeDocumentMoniker": "Masar.Shared\\CaregiverModel\\CaregiverDTO.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\CaregiverModel\\CaregiverDTO.cs",
+              "RelativeToolTip": "Masar.Shared\\CaregiverModel\\CaregiverDTO.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:46:36.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "AccountStatus.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\AccountStatus.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Enums\\AccountStatus.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Enums\\AccountStatus.cs",
+              "RelativeToolTip": "Masar.Domain\\Enums\\AccountStatus.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:52:50.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Caregiver_Alert.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\Caregiver_Alert.cs",
+              "RelativeDocumentMoniker": "Masar.Domain\\Entities\\Caregiver_Alert.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Domain\\Entities\\Caregiver_Alert.cs",
+              "RelativeToolTip": "Masar.Domain\\Entities\\Caregiver_Alert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:21:12.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LightingPreference.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\EnumsUser\\LightingPreference.cs",
+              "RelativeDocumentMoniker": "Masar.Shared\\EnumsUser\\LightingPreference.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\Masar.Shared\\EnumsUser\\LightingPreference.cs",
+              "RelativeToolTip": "Masar.Shared\\EnumsUser\\LightingPreference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:50:55.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ContactController.cs",
+              "DocumentMoniker": "D:\\Masar (2)\\Masar\\WebApplication1\\MVC\\Controllers\\ContactController.cs",
+              "RelativeDocumentMoniker": "MVC\\Controllers\\ContactController.cs",
+              "ToolTip": "D:\\Masar (2)\\Masar\\WebApplication1\\MVC\\Controllers\\ContactController.cs",
+              "RelativeToolTip": "MVC\\Controllers\\ContactController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T22:26:18.75Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

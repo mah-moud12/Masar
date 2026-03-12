@@ -1,0 +1,215 @@
+﻿@{
+    ViewData["Title"] = "Masar Features";
+}
+
+<style>
+    /* ======================= Reset ======================= */
+    html, body {
+            margin: 0;
+            padding: 0;
+        }
+
+    /* ======================= Main Content ======================= */
+    .head {
+        padding: 60px 20px 40px;
+        text-align: center;
+    }
+
+        .head h1 {
+            font-size: 2.5rem;
+            color: var(--brand);
+            margin-bottom: 10px;
+        }
+
+        .head p {
+            color: var(--text-gray);
+        }
+
+    /* ======================= Feature Rows ======================= */
+    .feature-row {
+        display: flex;
+        flex-direction: column; /* Mobile first */
+        align-items: center;
+        gap: 40px;
+        padding: 40px 5%;
+        max-width: 1200px;
+        margin: 0 auto 80px auto;
+    }
+
+        .feature-row.reverse {
+            flex-direction: column-reverse; /* default for mobile */
+        }
+
+    .feature-image-wrapper {
+        width: 100%;
+        flex: 1;
+    }
+
+    .image-main {
+        width: 100%;
+        max-width: 400px;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+        object-fit: cover;
+        border-radius: 10%;
+    }
+
+    .feature-text-content {
+        width: 100%;
+        flex: 1;
+        text-align: center;
+    }
+
+        .feature-text-content h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .feature-text-content p {
+            font-size: 18px;
+            color: #555;
+        }
+
+    .feature-icon {
+        width: 60px;
+        height: 60px;
+        background: #e6f7ee;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+        .feature-icon img {
+            width: 28px;
+        }
+
+    /* ======================= Additional Features Grid ======================= */
+    .features-container {
+        background: #f7f8fa;
+        padding: 80px 5%;
+        margin-top: 50px;
+    }
+
+    .section-title {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 2rem;
+    }
+
+    .cards-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .feature-carded {
+        background: #fff;
+        padding: 30px;
+        border-radius: 20px;
+        border: 1px solid #eee;
+        transition: transform 0.3s ease;
+    }
+
+        .feature-carded:hover {
+            transform: translateY(-5px);
+        }
+
+    /* ======================= Desktop Styles ======================= */
+    @@media (min-width: 768px) {
+        .feature-row {
+            flex-direction: row;
+            justify-content: space-between;
+        }
+
+            .feature-row.reverse {
+                flex-direction: row-reverse;
+            }
+
+        .feature-text-content {
+            text-align: left;
+        }
+    }
+</style>
+
+<section class="content">
+    <div class="head">
+        <h1>Masar Features</h1>
+        <p>A comprehensive set of smart solutions to provide a safe and comfortable navigation experience</p>
+    </div>
+
+    <!-- Feature Rows -->
+    <div class="feature-row">
+        <div class="feature-image-wrapper">
+            <img class="image-main" src="~/images/image/location.jpg" alt="Safe Route Planning">
+        </div>
+        <div class="feature-text-content">
+            <div class="feature-icon"><img src="~/images/icon/location.png" alt="icon"></div>
+            <h2>Safe Route Planning</h2>
+            <p>We use artificial intelligence to identify the best routes equipped with ramps, elevators, and audio signals. We avoid roads with obstacles or unsuitable stairs.</p>
+        </div>
+    </div>
+
+    <div class="feature-row reverse">
+        <div class="feature-image-wrapper">
+            <img class="image-main" src="~/images/image/sound.jpg" alt="Smart Voice Guidance">
+        </div>
+        <div class="feature-text-content">
+            <div class="feature-icon"><img src="~/images/icon/sound.png" alt="icon"></div>
+            <h2>Smart Voice Guidance</h2>
+            <p>Advanced voice assistant providing step-by-step instructions during navigation. Supports sign language and vibrations for the hearing impaired, and learns from your preferences.</p>
+        </div>
+    </div>
+
+    <div class="feature-row">
+        <div class="feature-image-wrapper">
+            <img class="image-main" src="~/images/image/phone.jpg" alt="Emergency SOS System">
+        </div>
+        <div class="feature-text-content">
+            <div class="feature-icon"><img src="~/images/icon/phone.png" alt="icon"></div>
+            <h2>Emergency SOS System</h2>
+            <p>Quick emergency button that instantly sends your current location to companions or emergency services. Includes direct calling and automatic alert sending.</p>
+        </div>
+    </div>
+
+    <div class="feature-row reverse">
+        <div class="feature-image-wrapper">
+            <img class="image-main" src="~/images/image/bus.jpg" alt="Equipped Transportation">
+        </div>
+        <div class="feature-text-content">
+            <div class="feature-icon"><img src="~/images/icon/bus.png" alt="icon"></div>
+            <h2>Equipped Transportation</h2>
+            <p>View and book transportation specially equipped for people with special needs. You can book directly from the app and ensure the required specifications are available.</p>
+        </div>
+    </div>
+
+    <!-- Additional Features -->
+    <div class="features-container">
+        <h2 class="section-title">Additional Features</h2>
+        <div class="cards-grid">
+            <div class="feature-carded">
+                <div class="feature-icon"><img src="~/images/icon/error.png" alt="icon"></div>
+                <h3>Instant Alerts</h3>
+                <p>Real-time notifications when there are obstacles, maintenance work, or traffic congestion on the road.</p>
+            </div>
+            <div class="feature-carded">
+                <div class="feature-icon"><img src="~/images/icon/users.png" alt="icon"></div>
+                <h3>Location Sharing</h3>
+                <p>Share your live location with companions and family for peace of mind.</p>
+            </div>
+            <div class="feature-carded">
+                <div class="feature-icon"><img src="~/images/icon/Vector.png" alt="icon"></div>
+                <h3>Customized by Needs</h3>
+                <p>Routes are designed specifically according to your disability type and individual needs.</p>
+            </div>
+            <div class="feature-carded">
+                <div class="feature-icon"><img src="~/images/icon/caver.png" alt="icon"></div>
+                <h3>Secure Data</h3>
+                <p>Complete protection of your personal data and location with the highest security standards.</p>
+            </div>
+        </div>
+    </div>
+</section>

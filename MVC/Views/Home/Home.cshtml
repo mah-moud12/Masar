@@ -1,0 +1,327 @@
+﻿
+@{
+    ViewData["Title"] = "Masar Home";
+    // لو مبعتش بيانات من الكنترولر لسه، الكود هيفضل شغال بالبيانات الثابتة تحت
+}
+<style>
+    /* ======================= Global Styles ======================= */
+    :root {
+        --brand: #2e8b57; /* Masar Green */
+        --brand-light: #3cb371;
+        --brand-dark: #1e5631;
+        --text-dark: #333;
+        --text-light: #fff;
+        --text-gray: #666;
+        --bg-light: #f8f9fa;
+        --bg-white: #fff;
+        /* لون خلفية خفيف مشتق من البراند للبطاقات */
+        --bg-green-tint: rgba(46, 139, 87, 0.08);
+        --shadow: 2px 4px 6px rgba(0, 0, 0, 0.1);
+        --border-color: #e0e0e0;
+        --radius: 5px;
+        --transition: all 0.3s ease;
+    }
+
+
+
+    /* Hero Section */
+    .hero {
+        background-color: rgba(60, 179, 113, 0.4);
+        background-image: url('@Url.Content("~/images/image/Frame.png")'); /* ضع الصورة الخاصة بك هنا */
+        background-size: cover;
+        background-position: center;
+        background-blend-mode: multiply;
+        color: var(--text-light);
+        padding: 100px 0;
+        text-align: center;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+    }
+
+    .hero-content h1 {
+        font-size: 2.8rem;
+        margin-bottom: 20px;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+        font-weight: 700;
+    }
+
+    .hero-content p {
+        font-size: 1.25rem;
+        margin-bottom: 30px;
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+        text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-buttons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+
+    /* Why Masar Section */
+    .why-masar {
+        padding: 100px 0;
+        background-color: var(--bg-white);
+    }
+
+        .why-masar h2 {
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 2.2rem;
+            color: var(--text-dark);
+            font-weight: 700;
+        }
+
+    .section-intro {
+        text-align: center;
+        margin-bottom: 30px;
+        color: var(--text-gray);
+        max-width: 700px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 1.1rem;
+        line-height: 1.6;
+    }
+
+    .features-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(280px, 1fr));
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .feature-card {
+        background-color: #fff;
+        border-radius: 10px;
+        padding: 25px;
+        text-align: center;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+        border: 1px solid #f0f0f0;
+    }
+
+        .feature-card .icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            color: var(--brand-light);
+            background-color: rgba(46,139,87,.10); /* نفس الأخضر الفاتح */
+            border: 1px solid rgba(46,139,87,.18);
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            border-color: rgba(46, 139, 87, 0.2);
+        }
+
+        .feature-card .icon img {
+            width: 30px;
+            height: 30px;
+            object-fit: contain;
+            display: block;
+            color: var(--brand-light);
+            filter: invert(48%) sepia(79%) saturate(456%) hue-rotate(118deg) brightness(95%) contrast(95%);
+        }
+
+        .feature-card h3 {
+            margin-bottom: 15px;
+            color: var(--text-dark);
+            font-size: 1.3rem;
+            font-weight: 600;
+        }
+
+        .feature-card p {
+            color: var(--text-gray);
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+    /* Download Section */
+    .download {
+        background-color: var(--brand);
+        color: var(--text-light);
+        padding: 60px 0;
+        text-align: center;
+    }
+
+        .download h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .download p {
+            margin-bottom: 30px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+    .download-buttons {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .download-btn {
+        background-color: var(--text-light);
+        color: var(--brand);
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: var(--radius);
+        font-weight: bold;
+        transition: var(--transition);
+    }
+
+        .download-btn:hover {
+            background-color: var(--bg-light);
+        }
+
+    /* Driver Section */
+    .driver {
+        padding: 60px 0;
+        background-color: var(--bg-white);
+        text-align: center;
+    }
+
+        .driver h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .driver p {
+            margin-bottom: 30px;
+            color: var(--text-gray);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+    .driver-btn {
+        background-color: var(--brand);
+        color: var(--text-light);
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: var(--radius);
+        font-weight: bold;
+        transition: var(--transition);
+    }
+
+        .driver-btn:hover {
+            background-color: var(--brand-dark);
+        }
+
+
+</style>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <h1>Masar - Safe Navigation for People with Special Needs</h1>
+            <p>A smart app that helps everyone safely and independently travels</p>
+            <div class="hero-buttons">
+                <a href="#download" class="btn primary">Download App</a>
+                <a href="index_Features.html" class="btn secondary">Discover Features</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Masar Section -->
+<section class="why-masar" id="features">
+    <div class="container">
+        <h2>Why Masar?</h2>
+        <p class="section-intro">We aim to make life easier for people with disabilities and elderly</p>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon">
+                    <img src="~/images/icon/location.png" alt="Safe Route Planning">
+                </div>
+                <h3>Safe Route Planning</h3>
+                <p>Customized routing designed to provide the safest path for users</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">
+                    <img src="~/images/icon/sound.png" alt="Real-Time Voice Guidance">
+                </div>
+                <h3>Real-Time Voice Guidance</h3>
+                <p>Clear audio instructions to help navigate through complex environments</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">
+                    <img src="~/images/icon/error.png" alt="Obstacle Alerts">
+                </div>
+                <h3>Obstacle Alerts</h3>
+                <p>Timely warnings about obstacles on the path to ensure safe travel</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">
+                    <img src="~/images/icon/bus.png" alt="Accessible Transportation">
+                </div>
+                <h3>Accessible Transportation</h3>
+                <p>Information about accessible public transportation options in your area</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">
+                    <img src="~/images/icon/phone.png" alt="SOS Feature">
+                </div>
+                <h3>SOS Feature</h3>
+                <p>Emergency assistance with one tap when you need immediate help</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">
+                    <img src="~/images/icon/users.png" alt="Companion Support">
+                </div>
+                <h3>Companion Support</h3>
+                <p>Connect with trusted companions who can assist with your journey</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Download Section -->
+<section class="download" id="download">
+    <div class="container">
+        <h2>Start Your Journey Now</h2>
+        <p>Download the app and enjoy a safe and convenient travel experience</p>
+        <div class="download-buttons">
+            <a href="#" class="download-btn"><i class="fab fa-apple"></i> Download from App Store</a>
+            <a href="#" class="download-btn"><i class="fab fa-google-play"></i> Download from Google Play</a>
+        </div>
+    </div>
+</section>
+
+<!-- Driver Section -->
+<section class="driver" id="join">
+    <div class="container">
+        <h2>Are You a Driver?</h2>
+        <p>Join our driver network and help provide transportation for people with special needs</p>
+        <a href="index_Join.html" class="driver-btn">Apply As Driver</a>
+    </div>
+
+</section>

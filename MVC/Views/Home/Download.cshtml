@@ -1,0 +1,247 @@
+﻿@{
+    ViewData["Title"] = "Masar About";
+}
+<style>
+
+    /* ======================= Download Content (Old Design) ======================= */
+    .container1 {
+        padding: 60px 0;
+        text-align: center;
+    }
+
+    .download-logo {
+        width: 55px;
+        margin-bottom: 10px;
+    }
+
+    .download-title {
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+    .download-subtitle {
+        font-size: 15px;
+        color: #666;
+        margin-bottom: 40px;
+    }
+
+    .download-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 26px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .download-card {
+        background: #fff;
+        border-radius: 16px;
+        padding: 35px 25px;
+        box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        border: 1px solid #e6e6e6;
+        text-align: center;
+    }
+
+    .download-icon {
+        width: 80px;
+        height: 80px;
+        background: #e6f7ee;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 20px;
+    }
+
+        .download-icon img {
+            width: 25px;
+            opacity: 0.8;
+        }
+
+    .download-card h3 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 8px;
+    }
+
+    .store-description {
+        font-size: 14px;
+        color: var(--text-gray);
+        margin-bottom: 18px;
+    }
+
+    .store-btn {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        background: var(--brand-dark);
+        color: var(--bg-white);
+        padding: 12px 18px;
+        border-radius: 8px;
+        font-size: 15px;
+        font-weight: 600;
+        margin: 0 auto 12px;
+    }
+
+        .store-btn img {
+            width: 20px;
+        }
+
+    .store-note {
+        font-size: 13px;
+        color: var(--text-gray);
+    }
+
+    /* QR Section */
+    .qr-card {
+        max-width: 700px;
+        margin: 0 auto 40px;
+        background: #f7f8fa;
+        border-radius: 24px;
+        padding: 40px 30px 50px;
+        text-align: center;
+    }
+
+    .qr-icon {
+        width: 64px;
+        height: 64px;
+        border-radius: 50%;
+        background: #e6f7ee;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 18px;
+    }
+
+        .qr-icon span {
+            font-size: 18px;
+            font-weight: 600;
+            color: #2e8b57;
+        }
+
+    .qr-box {
+        width: 210px;
+        height: 210px;
+        border-radius: 18px;
+        border: 4px solid #f0f0f0;
+        background: #ffffff;
+        margin: 40px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+        .qr-box img {
+            max-width: 100%;
+            height: auto;
+        }
+
+    /* Benefits */
+    .benefits-title {
+        text-align: center;
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 24px;
+    }
+
+    .benefits-grid {
+        max-width: 1000px;
+        margin: 40px auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+    }
+
+    .benefit-card {
+        background: #fff;
+        border-radius: 16px;
+        border: 1px solid #e4e6ea;
+        padding: 24px 18px;
+        text-align: center;
+        box-shadow: 0 3px 14px rgba(0,0,0,0.04);
+    }
+
+    .benefit-icon {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: #e6f7ee;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto 12px;
+    }
+
+        .benefit-icon img {
+            width: 18px;
+        }
+
+</style>
+
+
+
+<section class="content">
+    <div class="container1">
+        <img src="~/images/logo/logo.png" class="download-logo" alt="logo">
+        <h2 class="download-title">Download Masar App</h2>
+        <p class="download-subtitle">Start your journey towards safer and more independent navigation now</p>
+
+        <div class="download-grid">
+            <div class="download-card">
+                <div class="download-icon">
+                    <img src="~/images/icon/apple.png" alt="iOS Icon">
+                </div>
+                <h3>iOS</h3>
+                <p class="store-description">Available on App Store for iPhone and iPad</p>
+                <a href="#" class="store-btn">
+                    <img src="~/images/icon/apple.png" alt=""> Download from App Store
+                </a>
+                <p class="store-note">Requires iOS 13.0 or later</p>
+            </div>
+
+            <div class="download-card">
+                <div class="download-icon">
+                    <img src="~/images/icon/android.png" alt="Android Icon">
+                </div>
+                <h3>Android</h3>
+                <p class="store-description">Available on Google Play for Android devices</p>
+                <a href="#" class="store-btn">
+                    <img src="~/images/icon/android.png" alt=""> Download from Google Play
+                </a>
+                <p class="store-note">Requires Android 8.0 or later</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container2">
+        <div class="qr-card">
+            <div class="qr-icon"><span>QR</span></div>
+            <h2 class="qr-title">Scan QR Code</h2>
+            <p class="qr-subtitle">Use your phone camera to scan the code and download the app directly</p>
+            <div class="qr-box">
+                <img src="~/images/icon/QR code.PNG" alt="QR Code">
+            </div>
+        </div>
+
+        <h2 class="benefits-title">What You'll Get</h2>
+        <div class="benefits-grid">
+            <div class="benefit-card">
+                <div class="benefit-icon"><img src="~/images/icon/mobile.png" alt="Easy Interface"></div>
+                <h3>Easy-to-Use Interface</h3>
+                <p>Intuitive design that's easy to navigate for all users.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon"><img src="~/images/icon/apple.png" alt="Device Compatible"></div>
+                <h3>Device Compatible</h3>
+                <p>Works seamlessly on all smartphones and tablets.</p>
+            </div>
+            <div class="benefit-card">
+                <div class="benefit-icon"><img src="~/images/icon/view.png" alt="Updates"></div>
+                <h3>Continuous Updates</h3>
+                <p>We add new features and improvements regularly.</p>
+            </div>
+        </div>
+    </div>
+</section>
