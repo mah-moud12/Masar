@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Masar.Services Abstraction")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4c88ccd7fabc6acb45e906081022aba2629a490c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f33b59db170a2b0aad7f887f66cd4f894484bed1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Masar.Services Abstraction")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Masar.Services Abstraction")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

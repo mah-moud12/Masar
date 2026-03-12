@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "oSPEpZHvcQI=",
+  "dgSpecHash": "PLSNiiqm1js=",
   "success": true,
-  "projectFilePath": "C:\\Users\\maboy\\Downloads\\Masar (2) (4)\\Masar (2)\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj",
+  "projectFilePath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\maboy\\.nuget\\packages\\automapper\\16.0.0\\automapper.16.0.0.nupkg.sha512",
     "C:\\Users\\maboy\\.nuget\\packages\\microsoft.aspnetcore.cryptography.internal\\8.0.24\\microsoft.aspnetcore.cryptography.internal.8.0.24.nupkg.sha512",

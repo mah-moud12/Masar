@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "h0s0BCbYF/g=",
+  "dgSpecHash": "467KCc6hRm4=",
   "success": true,
-  "projectFilePath": "C:\\Users\\maboy\\Downloads\\Masar (2) (4)\\Masar (2)\\Masar\\WebApplication1\\Masar.Persistence\\Masar.Persistence.csproj",
+  "projectFilePath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Persistence\\Masar.Persistence.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\maboy\\.nuget\\packages\\automapper\\16.0.0\\automapper.16.0.0.nupkg.sha512",
     "C:\\Users\\maboy\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
