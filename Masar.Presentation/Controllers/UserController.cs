@@ -2,6 +2,7 @@
 using Masar.Services_Abstraction;
 using Masar.Shared.Invite;
 using Masar.Shared.UserModel;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using System;
 using System.Collections.Generic;
@@ -18,7 +19,7 @@ namespace Masar.Presentation.Controllers
     {
         private readonly IUserServices _userServices;
         //private readonly ICaregiverInviteServices _inviteService;
-//, ICaregiverInviteServices caregiverInviteServices
+        //, ICaregiverInviteServices caregiverInviteServices
         public UserController(IUserServices userServices)
         {
             _userServices = userServices;
@@ -26,6 +27,7 @@ namespace Masar.Presentation.Controllers
         }
 
         [HttpGet]
+        [Authorize]
         //[RedisAtrribute]
         public async Task<ActionResult<IEnumerable<UserDTO>>> GetAllUser()
         {

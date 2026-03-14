@@ -52,3 +52,21 @@ C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Pre
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\refint\Masar.Presentation.dll
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Presentation.pdb
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\ref\Masar.Presentation.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\bin\Debug\net8.0\Masar.Presentation.deps.json
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\bin\Debug\net8.0\Masar.Presentation.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\bin\Debug\net8.0\Masar.Presentation.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\bin\Debug\net8.0\Masar.Services Abstraction.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\bin\Debug\net8.0\Masar.Shared.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\bin\Debug\net8.0\Masar.Services Abstraction.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\bin\Debug\net8.0\Masar.Shared.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Presentation.csproj.AssemblyReference.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Presentation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Presentation.AssemblyInfoInputs.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Presentation.AssemblyInfo.cs
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Presentation.csproj.CoreCompileInputs.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Presentation.sourcelink.json
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Pr.880CD1A3.Up2Date
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Presentation.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\refint\Masar.Presentation.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\Masar.Presentation.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Presentation\obj\Debug\net8.0\ref\Masar.Presentation.dll

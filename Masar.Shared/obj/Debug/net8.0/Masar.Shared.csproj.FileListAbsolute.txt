@@ -34,3 +34,15 @@ C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Sha
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\refint\Masar.Shared.dll
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\Masar.Shared.pdb
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\ref\Masar.Shared.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\bin\Debug\net8.0\Masar.Shared.deps.json
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\bin\Debug\net8.0\Masar.Shared.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\bin\Debug\net8.0\Masar.Shared.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\Masar.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\Masar.Shared.AssemblyInfoInputs.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\Masar.Shared.AssemblyInfo.cs
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\Masar.Shared.csproj.CoreCompileInputs.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\Masar.Shared.sourcelink.json
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\Masar.Shared.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\refint\Masar.Shared.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\Masar.Shared.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Shared\obj\Debug\net8.0\ref\Masar.Shared.dll

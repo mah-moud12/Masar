@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Masar.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f33b59db170a2b0aad7f887f66cd4f894484bed1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1d2d8d783002e154cf2ee2f2ce20e58210706048")]
 [assembly: System.Reflection.AssemblyProductAttribute("Masar.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Masar.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

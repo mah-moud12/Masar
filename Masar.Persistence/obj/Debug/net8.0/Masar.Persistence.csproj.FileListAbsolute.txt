@@ -64,3 +64,25 @@ C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Per
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Persistence.sourcelink.json
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Pe.8922A360.Up2Date
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\ref\Masar.Persistence.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Persistence.deps.json
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Persistence.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Persistence.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Domain.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Services Abstraction.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Services.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Shared.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Services.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Domain.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Services Abstraction.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\bin\Debug\net8.0\Masar.Shared.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Persistence.csproj.AssemblyReference.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Persistence.AssemblyInfoInputs.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Persistence.AssemblyInfo.cs
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Persistence.sourcelink.json
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Pe.8922A360.Up2Date
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Persistence.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\refint\Masar.Persistence.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\Masar.Persistence.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Persistence\obj\Debug\net8.0\ref\Masar.Persistence.dll

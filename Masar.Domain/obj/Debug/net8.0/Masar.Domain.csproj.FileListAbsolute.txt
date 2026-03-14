@@ -35,3 +35,16 @@ C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Dom
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.pdb
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\ref\Masar.Domain.dll
 C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.csproj.AssemblyReference.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\bin\Debug\net8.0\Masar.Domain.deps.json
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\bin\Debug\net8.0\Masar.Domain.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\bin\Debug\net8.0\Masar.Domain.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.csproj.AssemblyReference.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.AssemblyInfoInputs.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.AssemblyInfo.cs
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.csproj.CoreCompileInputs.cache
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.sourcelink.json
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\refint\Masar.Domain.dll
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\Masar.Domain.pdb
+C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Domain\obj\Debug\net8.0\ref\Masar.Domain.dll

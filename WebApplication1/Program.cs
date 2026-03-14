@@ -8,9 +8,12 @@ using Masar.Services;
 using Masar.Services.MappingProfile;
 using Masar.Services_Abstraction;
 using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
 using StackExchange.Redis;
+using System.Text;
 using WebApplication1.ExceptionHandler;
 using WebApplication1.Extensions;
 
@@ -56,6 +59,24 @@ namespace WebApplication1
             builder.Services.AddDbContext<StoreIdentityDbContext>(opt =>
             {
                 opt.UseSqlServer(builder.Configuration.GetConnectionString("IdentityConnection"));
+            });
+
+
+            builder.Services.AddAuthentication(opt =>
+            {
+                opt.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
+                opt.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+            }).AddJwtBearer(opt =>
+            {
+                opt.TokenValidationParameters = new TokenValidationParameters()
+                {
+                    ValidateIssuer = true,
+                    ValidateAudience = true,
+                    ValidateLifetime = true,
+                    ValidIssuer = builder.Configuration["JWTOptions:Issuer"],
+                    ValidAudience = builder.Configuration["JWTOptions:Audience"],
+                    IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(builder.Configuration["JWTOptions:SecretKey"]!))
+                };
             });
             #endregion
 

@@ -978,6 +978,10 @@
             "type": "string",
             "nullable": true
           },
+          "driverName": {
+            "type": "string",
+            "nullable": true
+          },
           "country": {
             "type": "string",
             "nullable": true
