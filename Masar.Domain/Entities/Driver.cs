@@ -29,12 +29,12 @@ namespace Masar.Domain.Entities
         public double Licences { get; set; } = default!;// ده الرقم بتاع رخصة السواق 
         public string? CriminalRecord { get; set; } 
         public string? CarLicensePhoto { get; set; } 
-        public string? DriveLicensePhoto { get; set; } 
+        public string? DriveLicensePhoto { get; set; }
 
         #region Relationships
 
         #region Driver - EndUser
-        public Driver_EndUser? Driver_EndUser { get; set; }
+        public ICollection<Trip> EndUserRequests { get; set; } = new List<Trip>();
         #endregion
         #endregion
 

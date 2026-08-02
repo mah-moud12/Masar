@@ -98,6 +98,19 @@ namespace Masar.Persistence.IdentityData.DataSeeding
                         UserName = "moamenreda",
                         Email = "moamenreda@gmail.com",
                         PhoneNumber = "01000000000",
+                        
+                    };
+
+                    var AdminApp = new Admin()
+                    {
+                        FullName = Admin01.FullName,
+                        Addresses = new Address()
+                        {
+                            Street = "123 Main St",
+                            City = "Cairo",
+                            Country = "Egypt",
+                        },
+                        ApplicationUserId = Admin01.Id,
                     };
 
 
@@ -120,28 +133,13 @@ namespace Masar.Persistence.IdentityData.DataSeeding
                         ApplicationUserId = Driver.Id,
                     };
 
-                    var Caregiver01 = new ApplicationUser()
-                    {
-                        FullName = "El Ashmawy",
-                        UserName = "elashmawy",
-                        Email = "elashmawy@gmail.com",
-                        PhoneNumber = "01000000000",
-                    };
-                    var Caregiver02 = new ApplicationUser()
-                    {
-                        FullName = "Rashad",
-                        UserName = "rashad",
-                        Email = "rashad@gmail.com",
-                        PhoneNumber = "01000000000",
-                    };
-
+     
                     #region Create Users
                     await user.CreateAsync(EndUser01, "P@ssw0rd");
                     await user.CreateAsync(EndUser02, "P@ssw0rd");
                     await user.CreateAsync(Admin01, "P@ssw0rd");
                     await user.CreateAsync(Driver, "P@ssw0rd");
-                    await user.CreateAsync(Caregiver01, "P@ssw0rd");
-                    await user.CreateAsync(Caregiver02, "P@ssw0rd"); 
+
                     #endregion
 
                     #region Roles
@@ -149,9 +147,12 @@ namespace Masar.Persistence.IdentityData.DataSeeding
                     await user.AddToRoleAsync(EndUser02, "EndUser");
                     await user.AddToRoleAsync(Admin01, "Admin");
                     await user.AddToRoleAsync(Driver, "Driver");
-                    await user.AddToRoleAsync(Caregiver01, "Caregiver");
-                    await user.AddToRoleAsync(Caregiver02, "Caregiver"); 
+
                     #endregion
+                    db.Add(endUser01);
+                    db.Add(endUser02);
+                    db.Add(driver);
+                    db.Add(AdminApp);
                     await db.SaveChangesAsync();
                 }
             }

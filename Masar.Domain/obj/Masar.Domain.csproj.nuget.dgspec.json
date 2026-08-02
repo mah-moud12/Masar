@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {}
+    "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {
+    "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj",
         "projectName": "Masar.Domain",
-        "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj",
+        "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj",
         "packagesPath": "C:\\Users\\maboy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\obj\\",
+        "outputPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

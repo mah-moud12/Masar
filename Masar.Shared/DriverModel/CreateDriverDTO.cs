@@ -20,6 +20,7 @@ namespace Masar.Shared.DriverModel
         public string City { get; set; } = default!;
         public string Street { get; set; } = default!;
         public string Country { get; set; } = default!;
+        public string NationalId { get; set; } = default!;// رقم البطاقة الشخصية
 
 
         public VehicleType VehicleType { get; set; }
@@ -27,10 +28,8 @@ namespace Masar.Shared.DriverModel
         public int ExpireYear { get; set; } // سنة انتهاء رخصة  السواق
         public string DrivingExperience { get; set; } = default!;
 
-
         public string PhotoCar { get; set; } = default!;
         public string PersonalPhoto { get; set; } = default!;
-        public string NationalId { get; set; } = default!;// رقم البطاقة الشخصية
         public string DrugTestPhoto { get; set; } = default!;
         public string CriminalRecord { get; set; } = default!;
         public string CarLicensePhoto { get; set; } = default!;

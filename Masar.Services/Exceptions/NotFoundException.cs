@@ -12,7 +12,7 @@ namespace Masar.Services.Exceptions
         public DriverNotFound(int id):base($"Driver with id {id} not found") { }
         public DriverNotFound():base($"Drivers not found") { }
     }
-    class UserNotFound: NotFoundException
+    public class UserNotFound: NotFoundException
     {
         public UserNotFound(int id):base($"User with id {id} not found"){ }
         public UserNotFound(string id):base($"User with id {id} not found"){ }
@@ -27,6 +27,11 @@ namespace Masar.Services.Exceptions
     {
         public InviteNotFound(int id):base($"Invite with id {id} not found") { }
         public InviteNotFound():base($"Invites not found") { }
+    }
+    class TripNotFound : NotFoundException
+    {
+        public TripNotFound(int id) : base($"Trip with id {id} not found") { }
+        public TripNotFound() : base($"Trips not found") { }
     }
 
 }

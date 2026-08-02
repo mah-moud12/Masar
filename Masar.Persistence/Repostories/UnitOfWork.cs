@@ -13,13 +13,18 @@ namespace Masar.Persistence.Repostories
     public class UnitOfWork : IUnitOfWork
     {
         private readonly MasarDbContext _dbContext;
-        public INotificationRepository GetNotificationRepository { get; }
+        public INotificationRepository NotificationRepository { get; }
+
+        public ILiveSharedRepository LiveSharedRepository { get; }
+
+
         private readonly Dictionary<Type, object> repositories = [];
 
-        public UnitOfWork(MasarDbContext dbContext,INotificationRepository notificationRepository)
+        public UnitOfWork(MasarDbContext dbContext,INotificationRepository notificationRepository,ILiveSharedRepository liveSharedRepository)
         {
             _dbContext = dbContext;
-            GetNotificationRepository = notificationRepository;
+            NotificationRepository = notificationRepository;
+            LiveSharedRepository = liveSharedRepository;
         }
 
 
@@ -37,4 +42,4 @@ namespace Masar.Persistence.Repostories
         public async Task<int> SaveChangesAsync()
             => await _dbContext.SaveChangesAsync();
     }
-}
+} 

@@ -1,0 +1,254 @@
+﻿@{
+    ViewData["Title"] = "All Driver Requests";
+    Layout = "_LayoutDashboard";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/style_Driver_Applications.css">
+}
+
+@{
+    int countOfPending = ViewBag.CountPendingRequests ?? 0;
+    int countOfAproved = ViewBag.CountApprovedRequests ?? 0;
+    int countOfRejected = ViewBag.CountRejectedRequests ?? 0;
+    int countOfTotal = countOfPending + countOfAproved + countOfRejected;
+}
+
+<main class="da-main-content">
+    <header class="da-header-flex">
+        <div class="da-header-title">
+            <h1>Driver Applications</h1>
+            <p>Review and manage driver applications</p>
+        </div>
+    </header>
+
+    <section class="da-stats-grid">
+        <div class="da-card">
+            <div class="da-card-info">
+                <span>Pending</span>
+                <h3>@countOfPending</h3>
+            </div>
+            <div>
+                <img src="~/images/icon/yellow-clock.png" alt="clock">
+            </div>
+        </div>
+
+        <div class="da-card">
+            <div class="da-card-info">
+                <span>Approved</span>
+                <h3>@countOfAproved</h3>
+            </div>
+            <div>
+                <img src="~/images/icon/true.png" alt="true">
+            </div>
+        </div>
+
+        <div class="da-card">
+            <div class="da-card-info">
+                <span>Rejected</span>
+                <h3>@countOfRejected</h3>
+            </div>
+            <div>
+                <img src="~/images/icon/false.png" alt="false">
+            </div>
+        </div>
+
+        <div class="da-card">
+            <div class="da-card-info">
+                <span>Total</span>
+                <h3>@countOfTotal</h3>
+            </div>
+            <div>
+                <img src="~/images/icon/Douc.png" alt="document">
+            </div>
+        </div>
+    </section>
+
+    <section class="da-table-container">
+        <div class="da-requests-wrapper">
+            <div class="da-table-controls">
+                <div class="da-tabs">
+                    <button class="da-tab-btn da-active" data-filter="all">
+                        All Requests <span>@countOfTotal</span>
+                    </button>
+                    <button class="da-tab-btn" data-filter="pending">
+                        Pending <span>@countOfPending</span>
+                    </button>
+                    <button class="da-tab-btn" data-filter="approved">
+                        Approved <span>@countOfAproved</span>
+                    </button>
+                    <button class="da-tab-btn" data-filter="rejected">
+                        Rejected <span>@countOfRejected</span>
+                    </button>
+                </div>
+
+                <form method="get" asp-action="Index" class="da-search-wrapper" style="display: flex; gap: 10px;">
+                    <input type="hidden" name="PageIndex" value="1" />
+                    <input type="text" name="Search" value="@ViewBag.CurrentSearch" placeholder="Search by ID, name..." class="da-search-input" onchange="this.form.submit()">
+
+                    <select name="Sort" id="sortSelect" class="da-sort-dropdown" onchange="this.form.submit()">
+                        <option value="" disabled selected>Sort by...</option>
+                        <option value="newest">Newest Date</option>
+                        <option value="rating">Highest Rating</option>
+                    </select>
+                </form>
+            </div>
+
+            <div class="da-table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 60px;">ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>City</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                            <th style="text-align: center;">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="applicationTable">
+                        @foreach (var request in Model)
+                        {
+                            <tr class="da-request-row" data-status="@request.Status.ToString().ToLower()">
+                                <td>#@request.Id</td>
+                                <td class="da-bold-text">@request.FullName</td>
+                                <td>@request.Email</td>
+                                <td>@request.Phone</td>
+                                <td>@request.City</td>
+                                <td>
+                                    <span class="da-status-badge da-@request.Status.ToString().ToLower()">
+                                        @request.Status.ToString()
+                                    </span>
+                                </td>
+                                <td>@request.CreatedAt.ToString("yyyy-MM-dd")</td>
+                                <td class="da-action-cell">
+                                    @if (request.Status == Masar.Shared.Enums.DriverRequestStatus.Pending)
+                                    {
+                                        <button class="da-btn-approve" onclick="handleRequest(@request.Id, 'ApproveRequest', this)">Approve</button>
+                                        <button class="da-btn-reject" onclick="handleRequest(@request.Id, 'RejectRequest', this)">Reject</button>
+                                    }
+                                    else if (request.Status == Masar.Shared.Enums.DriverRequestStatus.Rejected)
+                                    {
+                                        <button class="da-btn-approve" onclick="handleRequest(@request.Id, 'ApproveRequest', this)">Approve</button>
+                                    }
+                                    else if (request.Status == Masar.Shared.Enums.DriverRequestStatus.Approved)
+                                    {
+                                        <button class="da-btn-reject" onclick="handleRequest(@request.Id, 'RejectRequest', this)">Reject</button>
+                                    }
+
+                                    <a asp-controller="ApplicationDriver" asp-action="ViewDetails" asp-route-id="@request.Id" class="da-btn-view">
+                                        View
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="da-pagination" style="margin-top: 20px; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; background: #f8f9f6; border-radius: 10px;">
+                <div class="da-pagination-text" style="font-size: 16px; color: #6c7a61;">
+                    Showing Page @ViewBag.CurrentPage of @ViewBag.TotalPages (@ViewBag.TotalItems entries)
+                </div>
+
+                <div class="da-pagination-controls" style="display: flex; align-items: center; gap: 25px;">
+                    @if (ViewBag.CurrentPage > 1)
+                    {
+                        <a href="?PageIndex=@(ViewBag.CurrentPage - 1)&Search=@ViewBag.CurrentSearch"
+                           class="da-prev-arrow"
+                           style="width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid transparent; color: var(--primary-green); font-size: 20px; text-decoration: none;">
+                            ❮
+                        </a>
+                    }
+
+                    @if (ViewBag.TotalPages > 0)
+                    {
+                        @for (int i = 1; i <= ViewBag.TotalPages; i++)
+                        {
+                            <a href="?PageIndex=@i&Search=@ViewBag.CurrentSearch"
+                               class="da-page-number @(i == ViewBag.CurrentPage ? "da-active" : "")"
+                               style="font-size: 22px; color: #6c7a61; text-decoration: none; position: relative; padding: 4px 6px;">
+                                @i
+                            </a>
+                        }
+                    }
+
+                    @if (ViewBag.CurrentPage < ViewBag.TotalPages)
+                    {
+                        <a href="?PageIndex=@(ViewBag.CurrentPage + 1)&Search=@ViewBag.CurrentSearch"
+                           class="da-next-arrow"
+                           style="width: 34px; height: 34px; display: flex; align-items: center; justify-content: center; border-radius: 50%; border: 1px solid transparent; color: var(--primary-green); font-size: 20px; text-decoration: none;">
+                            ❯
+                        </a>
+                    }
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const tabs = document.querySelectorAll('.da-tab-btn');
+            const rows = document.querySelectorAll('.da-request-row');
+
+            tabs.forEach(tab => {
+                tab.addEventListener('click', function () {
+                    tabs.forEach(t => t.classList.remove('da-active'));
+                    this.classList.add('da-active');
+
+                    const filterValue = this.getAttribute('data-filter');
+
+                    rows.forEach(row => {
+                        const rowStatus = row.getAttribute('data-status');
+
+                        if (filterValue === 'all' || filterValue === rowStatus) {
+                            row.style.display = '';
+                        } else {
+                            row.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+
+        function handleRequest(id, actionName, buttonElement) {
+            buttonElement.disabled = true;
+
+            fetch(`/ApplicationDriver/${actionName}/${id}`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                }
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    const row = buttonElement.closest('tr');
+                    const statusBadge = row.querySelector('.da-status-badge');
+
+                    if (actionName === 'ApproveRequest') {
+                        row.setAttribute('data-status', 'approved');
+                        statusBadge.className = 'da-status-badge da-approved';
+                        statusBadge.textContent = 'Approved';
+                    } else if (actionName === 'RejectRequest') {
+                        row.setAttribute('data-status', 'rejected');
+                        statusBadge.className = 'da-status-badge da-rejected';
+                        statusBadge.textContent = 'Rejected';
+                    }
+                    location.reload();
+                } else {
+                    alert("Error: " + data.message);
+                    buttonElement.disabled = false;
+                }
+            })
+            .catch(error => {
+                alert("An error occurred. Please try again.");
+                buttonElement.disabled = false;
+            });
+        }
+    </script>
+}

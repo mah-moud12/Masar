@@ -1,7 +1,7 @@
 ﻿using AutoMapper;
 using Masar.Domain.Entities;
+using Masar.Domain.Enums; // ضفنا دي عشان نقرأ حالة الطلب
 using Masar.Shared.UserModel;
-using System.Xml.Serialization;
 
 namespace Masar.Services.MappingProfile
 {
@@ -11,9 +11,6 @@ namespace Masar.Services.MappingProfile
         {
             // Map from UserDTO -> EndUser
             CreateMap<UserDTO, EndUser>()
-                // Do not map driver relationship when creating/updating EndUser from UserDTO to avoid creating incomplete Driver entities
-                .ForMember(d => d.Driver_EndUser, o => o.Ignore())
-                // Map the flat address fields on UserDTO into the Addresses object on EndUser
                 .ForMember(d => d.Addresses, o => o.MapFrom(src => new Address
                 {
                     Street = src.Street,
@@ -28,16 +25,29 @@ namespace Masar.Services.MappingProfile
                 .ForMember(dest => dest.City, opt => opt.MapFrom(src => src.Addresses != null ? src.Addresses.City : string.Empty))
                 .ForMember(dest => dest.Country, opt => opt.MapFrom(src => src.Addresses != null ? src.Addresses.Country : string.Empty))
                 .ForMember(dest => dest.AccountStatus, opt => opt.MapFrom(src => src.AccountStatus))
-                .ForMember(dest => dest.DriverName, opt => opt.MapFrom(src => src.Driver_EndUser!.Driver!.FullName ?? string.Empty));
-              
-                
+
+                .ForMember(dest => dest.DriverName, opt => opt.MapFrom(src =>
+                    src.DriverRequests != null
+                    ? src.DriverRequests.Where(r => r.Status == TripStatus.Accepted)
+                                        .Select(r => r.Driver!.FullName)
+                                        .FirstOrDefault() ?? string.Empty
+                    : string.Empty));
+
 
             CreateMap<EndUser, UserUpdateViewModelDTO>()
-                .ForMember(dest => dest.City, opt => opt.MapFrom(src => src.Addresses.City))
-                .ForMember(dest => dest.Street, opt => opt.MapFrom(src => src.Addresses.Street))
-                .ForMember(dest => dest.Country, opt => opt.MapFrom(src => src.Addresses.Country))
-                .ForMember(dest => dest.EmergancyContact, opt => opt.MapFrom(src => src.User_Emergancies.Select(x => x.EmergencyContact.Phone)))
-                .ReverseMap();
+    .ForMember(dest => dest.City, opt => opt.MapFrom(src => src.Addresses != null ? src.Addresses.City : string.Empty))
+    .ForMember(dest => dest.Street, opt => opt.MapFrom(src => src.Addresses != null ? src.Addresses.Street : string.Empty))
+    .ForMember(dest => dest.Country, opt => opt.MapFrom(src => src.Addresses != null ? src.Addresses.Country : string.Empty))
+
+    .ForMember(dest => dest.EmergancyContact, opt => opt.MapFrom(src =>
+        src.User_Emergancies != null && src.User_Emergancies.Any()
+        ? src.User_Emergancies.FirstOrDefault()!.EmergencyContact.Phone
+        : string.Empty))
+
+    .ReverseMap()
+    .ForPath(dest => dest.Addresses.City, opt => opt.MapFrom(src => src.City))
+    .ForPath(dest => dest.Addresses.Street, opt => opt.MapFrom(src => src.Street))
+    .ForPath(dest => dest.Addresses.Country, opt => opt.MapFrom(src => src.Country));
 
 
             CreateMap<CreateEndUserDTO, EndUser>()

@@ -9,7 +9,6 @@ namespace Masar.Shared.Enums
     public enum Vision_Level
     {
         normal = 1,
-        low,
         blind
     }
 }

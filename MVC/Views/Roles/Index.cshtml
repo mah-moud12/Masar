@@ -1,0 +1,90 @@
+﻿@model IEnumerable<IdentityRole>
+
+@{
+    ViewData["Title"] = "All Roles";
+    Layout = "_LayoutDashboard";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/style_roles_listing.css">
+    <link rel="stylesheet" href="~/css/CreateRole_style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+}
+
+@if (TempData["Successed Message"] is not null)
+{
+    <div id="Alert" class="alert alert-success alert-dismissible fade show d-flex align-items-center mt-3 animate__animated animate__fadeInRight"
+         style="background: rgba(35, 134, 54, 0.2); border: 1px solid #ffffff; color: #238636; z-index: 9999; position: relative;">
+        <i class="bi bi-check-circle-fill me-2 fs-5"></i>
+        <div>@TempData["Successed Message"]</div>
+        <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+@if (TempData["Error Message"] is not null)
+{
+    <div id="Alert" class="alert alert-danger alert-dismissible fade show d-flex align-items-center mt-3 animate__animated animate__fadeInRight"
+         style="background: rgba(248, 81, 73, 0.15); border: 1px solid #f85149; color: #ff7b72; z-index: 9999; position: relative;">
+        <i class="bi bi-exclamation-triangle-fill me-2 fs-5"></i>
+        <div>@TempData["Error Message"]</div>
+        <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+<div class="roles-page-wrapper">
+
+    <div class="roles-header-flex">
+        <h1>All Roles</h1>
+        <partial name="CreateRolePartialView" model="new RoleViewModel()" />
+    </div>
+
+    @if (Model.Any())
+    {
+        <div class="roles-table-scroll">
+            <table class="roles-custom-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Role Name</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var role in Model)
+                    {
+                        <tr>
+                            <td>@role.Id</td>
+                            <td>@role.Name</td>
+                            <td>
+                                <a class="btn-roles-edit" asp-action="Edit" asp-route-id="@role.Id">Edit</a>
+                                <a class="btn-roles-delete" asp-action="Delete" asp-route-id="@role.Id">Delete</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="roles-empty-box">
+            <h2>There are no roles created yet</h2>
+        </div>
+    }
+
+</div>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const alertBox = document.getElementById("Alert");
+            if (alertBox) {
+                setTimeout(() => {
+                    alertBox.classList.replace('animate__fadeInRight', 'animate__fadeOutRight');
+                    setTimeout(() => alertBox.remove(), 1000);
+                }, 2000);
+            }
+        });
+    </script>
+}

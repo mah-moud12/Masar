@@ -126,6 +126,23 @@
           }
         }
       },
+      "Microsoft.AspNetCore.Http.Features/5.0.17": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "5.0.1",
+          "System.IO.Pipelines": "5.0.2"
+        },
+        "compile": {
+          "lib/net5.0/Microsoft.AspNetCore.Http.Features.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net5.0/Microsoft.AspNetCore.Http.Features.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.AspNetCore.Identity.EntityFrameworkCore/8.0.24": {
         "type": "package",
         "dependencies": {
@@ -1757,7 +1774,8 @@
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
         "dependencies": {
-          "Masar.Shared": "1.0.0"
+          "Masar.Shared": "1.0.0",
+          "Microsoft.AspNetCore.Http.Features": "5.0.17"
         },
         "compile": {
           "bin/placeholder/Masar.Services Abstraction.dll": {}
@@ -1769,34 +1787,15 @@
       "Masar.Shared/1.0.0": {
         "type": "project",
         "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "Microsoft.AspNetCore.Http.Features": "5.0.17"
+        },
         "compile": {
           "bin/placeholder/Masar.Shared.dll": {}
         },
         "runtime": {
           "bin/placeholder/Masar.Shared.dll": {}
         }
-      },
-      "MVC/1.0.0": {
-        "type": "project",
-        "framework": ".NETCoreApp,Version=v8.0",
-        "dependencies": {
-          "Masar.Domain": "1.0.0",
-          "Masar.Persistence": "1.0.0",
-          "Masar.Services": "1.0.0",
-          "Masar.Services Abstraction": "1.0.0",
-          "Masar.Shared": "1.0.0",
-          "Microsoft.EntityFrameworkCore.SqlServer": "8.0.22",
-          "StackExchange.Redis": "2.11.0"
-        },
-        "compile": {
-          "bin/placeholder/MVC.dll": {}
-        },
-        "runtime": {
-          "bin/placeholder/MVC.dll": {}
-        },
-        "frameworkReferences": [
-          "Microsoft.AspNetCore.App"
-        ]
       }
     }
   },
@@ -1932,6 +1931,25 @@
         "lib/netstandard2.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.xml",
         "microsoft.aspnetcore.cryptography.keyderivation.8.0.24.nupkg.sha512",
         "microsoft.aspnetcore.cryptography.keyderivation.nuspec"
+      ]
+    },
+    "Microsoft.AspNetCore.Http.Features/5.0.17": {
+      "sha512": "3jG2xS+dx8DDCGV/F+STdPTg89lX3ao3dF/VEPvJaz3wzBIjuadipTtYNEXDIVuOPZwb6jdmhrX9jkzOIBm5cw==",
+      "type": "package",
+      "path": "microsoft.aspnetcore.http.features/5.0.17",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "THIRD-PARTY-NOTICES.TXT",
+        "lib/net461/Microsoft.AspNetCore.Http.Features.dll",
+        "lib/net461/Microsoft.AspNetCore.Http.Features.xml",
+        "lib/net5.0/Microsoft.AspNetCore.Http.Features.dll",
+        "lib/net5.0/Microsoft.AspNetCore.Http.Features.xml",
+        "lib/netstandard2.0/Microsoft.AspNetCore.Http.Features.dll",
+        "lib/netstandard2.0/Microsoft.AspNetCore.Http.Features.xml",
+        "microsoft.aspnetcore.http.features.5.0.17.nupkg.sha512",
+        "microsoft.aspnetcore.http.features.nuspec"
       ]
     },
     "Microsoft.AspNetCore.Identity.EntityFrameworkCore/8.0.24": {
@@ -4628,16 +4646,10 @@
       "type": "project",
       "path": "../Masar.Shared/Masar.Shared.csproj",
       "msbuildProject": "../Masar.Shared/Masar.Shared.csproj"
-    },
-    "MVC/1.0.0": {
-      "type": "project",
-      "path": "../MVC/MVC.csproj",
-      "msbuildProject": "../MVC/MVC.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
-      "MVC >= 1.0.0",
       "Masar.Domain >= 1.0.0",
       "Masar.Persistence >= 1.0.0",
       "Masar.Presentation >= 1.0.0",
@@ -4652,11 +4664,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+      "projectUniqueName": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
       "projectName": "WebApplication1",
-      "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
+      "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\WebApplication1\\WebApplication1.csproj",
       "packagesPath": "C:\\Users\\maboy\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\WebApplication1\\obj\\",
+      "outputPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\WebApplication1\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -4678,17 +4690,14 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {
-              "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj"
+            "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {
+              "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj"
             },
-            "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Persistence\\Masar.Persistence.csproj": {
-              "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Persistence\\Masar.Persistence.csproj"
+            "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Persistence\\Masar.Persistence.csproj": {
+              "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Persistence\\Masar.Persistence.csproj"
             },
-            "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Presentation\\Masar.Presentation.csproj": {
-              "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Presentation\\Masar.Presentation.csproj"
-            },
-            "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\MVC\\MVC.csproj": {
-              "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\MVC\\MVC.csproj"
+            "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Presentation\\Masar.Presentation.csproj": {
+              "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Presentation\\Masar.Presentation.csproj"
             }
           }
         }

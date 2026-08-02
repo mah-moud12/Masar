@@ -7,6 +7,7 @@
     @* <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" /> *@
     <link rel="stylesheet" href="~/css/NavbarUser.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/wwwroot/css/NavbarUser.css" asp-append-version="true" />
+    @await RenderSectionAsync("Styles", required: false)
 </head>
 <body>
     @* Top navigation partial (keeps layout clean) *@
@@ -21,9 +22,9 @@
                 <a asp-controller="Home" asp-action="Index">Home</a>
                 <a asp-controller="Home" asp-action="Feature">Features</a>
                 <a asp-controller="Home" asp-action="About">About</a>
-                <a asp-controller="Home" asp-action="Download">Download</a>
-                <a asp-controller="JoinAsDriver" asp-action="ShowForm">Join as Driver</a>
-                <a asp-controller="Contact" asp-action="ShowContect">Contact</a>
+                @* <a asp-controller="Home" asp-action="Download">Download</a> *@
+                @* <a asp-controller="Contact" asp-action="ShowContect">Contact</a> *@
+                @* <a asp-controller="Admin" asp-action="Login">Login</a> *@
             </nav>
 
             <button id="menuToggle" class="menu-toggle" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">

@@ -11,7 +11,7 @@ namespace Masar.Presentation.Controllers
 {
     [ApiController]
     [Route("api/[controller]")]
-    public class InviteCaregiverController :ControllerBase
+    public class InviteCaregiverController : ControllerBase
     {
         private readonly ICaregiverInviteServices caregiverInviteServices;
 
@@ -19,17 +19,33 @@ namespace Masar.Presentation.Controllers
         {
             this.caregiverInviteServices = caregiverInviteServices;
         }
-        [HttpPost]
-        public async Task<ActionResult<bool>> SendInvite(int id , InviteCaregiverDTO inviteCaregiverDTO)
+
+        [HttpPost("send/{id}")]
+        public async Task<ActionResult<bool>> SendInvite(int id, [FromBody] InviteCaregiverDTO inviteCaregiverDTO)
         {
             var invite = await caregiverInviteServices.SendInviteAsync(id, inviteCaregiverDTO);
             return Ok(invite);
         }
-        [HttpPost]
-        public async Task AcceptInvite(int inviteId)
+
+        [HttpPost("accept/{inviteId}")]
+        public async Task<IActionResult> AcceptInvite(int inviteId)
         {
             await caregiverInviteServices.AcceptInviteAsync(inviteId);
+            return Ok(new { message = "Invitation accepted successfully" });
         }
 
+        [HttpPost("reject/{inviteId}")]
+        public async Task<IActionResult> RejectInvite(int inviteId)
+        {
+            await caregiverInviteServices.RejectInviteAsync(inviteId);
+            return Ok(new { message = "Invitation rejected" });
+        }
+
+        [HttpGet("pending/{caregiverId}")]
+        public async Task<IActionResult> GetPendingInvites(int caregiverId)
+        {
+            var pendingInvites = await caregiverInviteServices.GetPendingInvitesAsync(caregiverId);
+            return Ok(pendingInvites);
+        }
     }
 }

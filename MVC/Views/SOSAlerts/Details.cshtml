@@ -1,0 +1,260 @@
+﻿@model Masar.Domain.Entities.SOS_Alert
+@{
+    ViewData["Title"] = "SOS Alert Details";
+    Layout = "_LayoutDashboard";
+    var user = ViewBag.EndUser as Masar.Domain.Entities.EndUser;
+}
+
+@section Styles {
+    <style>
+        .sos-details-wrapper {
+            padding: 24px;
+            max-width: 1200px;
+            margin: 0 auto;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .sos-card {
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+            border: 1px solid #edf2f7;
+            overflow: hidden;
+            margin-bottom: 24px;
+        }
+
+        .sos-card-header {
+            padding: 20px 24px;
+            background: #fafafa;
+            border-bottom: 1px solid #edf2f7;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .sos-title-area h2 {
+            margin: 0;
+            font-size: 20px;
+            color: #1a202c;
+            font-weight: 600;
+        }
+
+        .sos-title-area p {
+            margin: 4px 0 0 0;
+            font-size: 13px;
+            color: #718096;
+        }
+
+        .sos-status-badge {
+            background-color: #fff5f5;
+            color: #e53e3e;
+            border: 1px solid #fed7d7;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 13px;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+            .sos-status-badge::before {
+                content: '';
+                width: 8px;
+                height: 8px;
+                background-color: #e53e3e;
+                border-radius: 50%;
+                display: inline-block;
+                animation: pulse-red 1.5s infinite;
+            }
+
+        .sos-card-body {
+            padding: 24px;
+        }
+
+        .sos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+        }
+
+        .section-box {
+            background: #f8fafc;
+            border-radius: 8px;
+            padding: 20px;
+            border: 1px solid #f1f5f9;
+        }
+
+            .section-box h3 {
+                margin: 0 0 16px 0;
+                font-size: 15px;
+                color: #334155;
+                font-weight: 600;
+                border-bottom: 1px solid #e2e8f0;
+                padding-bottom: 8px;
+                display: flex;
+                align-items: center;
+                gap: 8px;
+            }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px solid #f1f5f9;
+            font-size: 14px;
+        }
+
+            .info-row:last-child {
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+
+        .info-label {
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        .info-value {
+            color: #0f172a;
+            font-weight: 600;
+        }
+
+        .user-profile-meta {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+        }
+
+        .user-meta-avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #e2e8f0;
+            object-fit: cover;
+        }
+
+        .action-footer {
+            display: flex;
+            justify-content: flex-end;
+            padding: 0 24px 24px 24px;
+        }
+
+        .btn-back {
+            background-color: #ffffff;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+            padding: 9px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.2s;
+        }
+
+            .btn-back:hover {
+                background-color: #f8fafc;
+                color: #1e293b;
+                border-color: #94a3b8;
+            }
+
+        @@keyframes pulse-red {
+            0% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(229, 62, 62, 0.7);
+            }
+
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 6px rgba(229, 62, 62, 0);
+            }
+
+            100% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(229, 62, 62, 0);
+            }
+        }
+    </style>
+}
+
+<div class="sos-details-wrapper">
+    <div class="sos-card">
+        <div class="sos-card-header">
+            <div class="sos-title-area">
+                <h2>SOS Alert Incident Details</h2>
+                <p>Registered Incident ID: #@Model.Id</p>
+            </div>
+            <span class="sos-status-badge">Emergency Active</span>
+        </div>
+
+        <div class="sos-card-body">
+            <div class="sos-grid">
+
+                <div class="section-box" style="border-top: 3px solid #e53e3e;">
+                    <h3>Location & Live Data</h3>
+                    <div class="info-row">
+                        <span class="info-label">Latitude</span>
+                        <span class="info-value">@Model.Latitude</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Longitude</span>
+                        <span class="info-value">@Model.Longitude</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">Status Level</span>
+                        <span class="info-value" style="color: #e53e3e;">Critical</span>
+                    </div>
+                </div>
+
+                <div class="section-box" style="border-top: 3px solid #198754;">
+                    <h3 style="color: #198754;">Distressed User Info</h3>
+                    @if (user != null)
+                    {
+                        <div class="user-profile-meta">
+                            @if (!string.IsNullOrEmpty(user.PersonalPhoto))
+                            {
+                                <img src="/images/EndUsers/@user.PersonalPhoto" class="user-meta-avatar" onerror="this.src='/images/icon/users.png';" />
+                            }
+                            else
+                            {
+                                <img src="/images/icon/users.png" class="user-meta-avatar" />
+                            }
+                            <div>
+                                <div style="font-weight: 600; color: #1e293b; font-size: 15px;">@user.FullName</div>
+                                <div style="font-size: 12px; color: #64748b;">End User Account</div>
+                            </div>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Full Name</span>
+                            <span class="info-value">@user.FullName</span>
+                        </div>
+                        @* <div class="info-row">
+                            <span class="info-label">Phone Number</span>
+                            <span class="info-value">@user.</span>
+                        </div> *@
+                    }
+                    else
+                    {
+                        <div style="color: #64748b; font-size: 14px; padding: 20px 0; text-align: center;">
+                            No specific user details found attached to this target identifier.
+                        </div>
+                    }
+                </div>
+
+            </div>
+        </div>
+
+        <div class="action-footer">
+            <a href="/Notifications" class="btn-back">
+                <span>Return to Center</span>
+            </a>
+        </div>
+    </div>
+</div>

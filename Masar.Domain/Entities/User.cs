@@ -15,9 +15,10 @@ namespace Masar.Domain.Entities
         // Id => User_Id
         public string FullName { get; set; } = default!;
         public DateTime DateOfBirth { get; set; }
-        // CreateAt => RegisterDate
+        // CreateAt => RegisterDateّ
         public Address Addresses { get; set; } = default!;
         public AccountStatus AccountStatus { get; set; }
         public string ApplicationUserId { get; set; } = default!;
+        public string? PersonalPhoto { get; set; }
     }
 }

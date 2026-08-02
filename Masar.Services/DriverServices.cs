@@ -159,6 +159,16 @@ namespace Masar.Services
             return await _unitOfWork.SaveChangesAsync() > 0;
         }
 
+        public async Task<bool> UpdateVehicleDetailsAsync(int id, UpdateVehicleDetailsDTO vehicleDetailsDTO)
+        {
+            var driver = await _repo.GetByIdAsync(id);
+            if (driver is null) throw new DriverNotFound(id);
+
+            _mapper.Map(vehicleDetailsDTO, driver);
+
+            _repo.Update(driver);
+            return await _unitOfWork.SaveChangesAsync() > 0;
+        }
         public async Task<bool> DeleteDriverAsync(int id)
         {
 
@@ -169,7 +179,6 @@ namespace Masar.Services
             {
                 _repo.Delete(driver);
                 return  await _unitOfWork.SaveChangesAsync() > 0;
-                throw new DriverNotFound(id);
             }
             
 

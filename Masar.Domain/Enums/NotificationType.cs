@@ -16,12 +16,12 @@ namespace Masar.Domain.Enums
         TripAccepted = 5,
         DriverArrived = 6,
         TripStarted = 7,
-        TripCompleted = 8,
+        TripCancelled = 8,
+        TripCompleted = 9,
 
-        EmergencyAlert = 9,
-        OffRouteAlert = 10,
-
-        SystemAnnouncement = 11,
-        AccountUpdate = 12
+        EmergencyAlert = 10,
+        OffRouteAlert = 11, 
+        SystemAnnouncement = 12,
+        AccountUpdate = 13
     }
 }

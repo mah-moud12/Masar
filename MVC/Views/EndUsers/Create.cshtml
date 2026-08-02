@@ -1,0 +1,177 @@
+﻿@model CreateEndUserDTO
+@{
+    ViewData["Title"] = "Users Management";
+    Layout = "_LayoutDashboard";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/style_add_member.css">
+}
+
+<div class="form-wrapper">
+    <div class="header-row">
+        <h1>Add New Member</h1>
+        <p>Fill in the information below to create a new profile.</p>
+    </div>
+
+    <div class="tabs-container">
+        <button type="button" class="tab-btn active" onclick="switchTab(event, 'personal-info')">Personal Information</button>
+        <button type="button" class="tab-btn" onclick="switchTab(event, 'health-data')">Health & Metrics</button>
+    </div>
+
+    <form asp-action="Create" method="post" enctype="multipart/form-data">
+
+        <div id="personal-info" class="tab-content active">
+            <div class="section-header">Basic Identity</div>
+
+            <div class="input-group" style="margin-bottom: 20px;">
+                <label>Profile Photo</label>
+                <div class="file-input-wrapper">
+                    <input asp-for="Photo" type="file" accept="image/*" id="photoInput" required />
+                    <img id="photoPreview" src="#" alt="Profile Preview" style="display:none; width: 100px; height: 100px; border-radius: 50%; object-fit: cover; margin-top: 10px; border: 2px solid #ddd;" />
+                </div>
+            </div>
+
+            <div class="grid-row">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input asp-for="FullName" placeholder="e.g. Ahmed Ali" />
+                    <span asp-validation-for="FullName" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input asp-for="Email" type="email" placeholder="name@domain.com" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input asp-for="Phone" placeholder="01XXXXXXXXX" />
+                    <span asp-validation-for="Phone" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>Date of Birth</label>
+                    <input asp-for="DateOfBarth" type="date" />
+                    <span asp-validation-for="DateOfBarth" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input asp-for="Password" type="password" />
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                </div>
+            </div>
+
+            <div class="section-header">Address</div>
+            <div class="grid-row">
+                <div class="input-group">
+                    <label>Country</label>
+                    <input asp-for="Country" />
+                    <span asp-validation-for="Country" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>City</label>
+                    <input asp-for="City" />
+                    <span asp-validation-for="City" class="text-danger"></span>
+                </div>
+                <div class="input-group" style="grid-column: span 2;">
+                    <label>Street Address</label>
+                    <input asp-for="Street" />
+                    <span asp-validation-for="Street" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <div id="health-data" class="tab-content" style="display:none;">
+            <div class="section-header">Accessibility Preferences</div>
+            <div class="grid-row">
+                <div class="input-group">
+                    <label>Vision Level</label>
+                    <select asp-for="Vision_Level" asp-items="Html.GetEnumSelectList<Masar.Shared.Enums.Vision_Level>()"></select>
+                    <span asp-validation-for="Vision_Level" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>Hearing Level</label>
+                    <select asp-for="Hearing_Level" asp-items="Html.GetEnumSelectList<Masar.Shared.Enums.Hearing_Level>()"></select>
+                    <span asp-validation-for="Hearing_Level" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>Mobility Mode</label>
+                    <select asp-for="MobilityMode" asp-items="Html.GetEnumSelectList<Masar.Shared.Enums.MobilityMode>()"></select>
+                    <span asp-validation-for="MobilityMode" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>Surface Preference</label>
+                    <select asp-for="SurfacePreference" asp-items="Html.GetEnumSelectList<Masar.Shared.Enums.SurfacePreference>()"></select>
+                    <span asp-validation-for="SurfacePreference" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>Slope Tolerance</label>
+                    <select asp-for="SlopeTolerance" asp-items="Html.GetEnumSelectList<Masar.Shared.Enums.SlopeTolerance>()"></select>
+                    <span asp-validation-for="SlopeTolerance" class="text-danger"></span>
+                </div>
+                <div class="input-group">
+                    <label>Lighting Preference</label>
+                    <select asp-for="LightingPreference" asp-items="Html.GetEnumSelectList<Masar.Shared.Enums.LightingPreference>()"></select>
+                    <span asp-validation-for="LightingPreference" class="text-danger"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-actions">
+            <a asp-controller="EndUsers" asp-action="Index" class="btn-back">Cancel</a>
+            <button type="submit" class="btn-submit">Save Member</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+<partial name="_ValidationScriptsPartial" />
+<script>
+    // دالة تبديل التابات
+    function switchTab(evt, tabName) {
+        var i, tabcontent, tablinks;
+        tabcontent = document.getElementsByClassName("tab-content");
+        for (i = 0; i < tabcontent.length; i++) {
+            tabcontent[i].style.display = "none";
+        }
+        tablinks = document.getElementsByClassName("tab-btn");
+        for (i = 0; i < tablinks.length; i++) {
+            tablinks[i].className = tablinks[i].className.replace(" active", "");
+        }
+        document.getElementById(tabName).style.display = "block";
+        evt.currentTarget.className += " active";
+    }
+
+    // الكود اللي بيتنفذ أول ما الصفحة تحمل
+    window.onload = function() {
+
+        // 1. كود الـ Preview للصورة
+        const photoInput = document.getElementById('photoInput');
+        const photoPreview = document.getElementById('photoPreview');
+
+        if(photoInput) {
+            photoInput.addEventListener('change', function(e) {
+                const file = e.target.files[0];
+                if (file) {
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        photoPreview.src = e.target.result;
+                        photoPreview.style.display = 'block';
+                    }
+                    reader.readAsDataURL(file);
+                }
+            });
+        }
+
+        // 2. كود فتح التاب اللي فيها Error (لو موجود jQuery)
+        if (typeof jQuery !== 'undefined') {
+            if ($('.field-validation-error').length > 0) {
+                var errorTab = $('.field-validation-error').first().closest('.tab-content').attr('id');
+                if (errorTab) {
+                    // محاكاة كليك على زرار التاب اللي فيها المشكلة
+                    document.querySelector('button[onclick*="' + errorTab + '"]').click();
+                }
+            }
+        }
+    };
+</script>
+}

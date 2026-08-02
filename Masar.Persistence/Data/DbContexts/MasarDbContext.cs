@@ -1,4 +1,5 @@
 ﻿using Masar.Domain.Entities;
+using Masar.Domain.Entities.Idenity;
 using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
@@ -18,15 +19,11 @@ namespace Masar.Persistence.Data.DbContexts
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
             modelBuilder.ApplyConfigurationsFromAssembly(Assembly.GetExecutingAssembly());
-            modelBuilder.Entity<CaregiverInvite>().Ignore(i => i.Id);
-
-            #region Notification
-            modelBuilder.Entity<Notification>()
-                            .HasOne(n => n.Receiver)
-                            .WithMany(u => u.Notifications)
-                            .HasForeignKey(n => n.ReceiverId)
-                            .OnDelete(DeleteBehavior.Cascade); 
-            #endregion 
+            modelBuilder.Entity<Trip>()
+            .HasOne(t => t.EndUser)
+            .WithMany(u => u.DriverRequests)
+            .HasForeignKey(t => t.EndUserId)
+            .OnDelete(DeleteBehavior.Restrict);
         }
 
         public DbSet<Admin> Admins { get; set; }
@@ -34,7 +31,8 @@ namespace Masar.Persistence.Data.DbContexts
         public DbSet<Admin_Alert> Admin_Alerts { get; set; }
         public DbSet<Caregiver> Caregivers { get; set; }
         public DbSet<Driver> Drivers { get; set; }
-        public DbSet<Driver_EndUser> Driver_EndUsers { get; set; }
+        public DbSet<Trip> Trips { get; set; }
+        public DbSet<DriverRequest> DriverRequests { get; set; }
         public DbSet<EmergencyContact> EmergencyContacts { get; set; }
         public DbSet<EndUser> EndUsers { get; set; }
         public DbSet<LiveShared> LiveShareds { get; set; }

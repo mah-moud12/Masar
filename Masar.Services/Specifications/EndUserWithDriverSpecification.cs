@@ -1,21 +1,46 @@
 ﻿using Masar.Domain.Entities;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using Masar.Domain.Enums;
+using Masar.Shared;
+using Masar.Shared.Enums;
 
 namespace Masar.Services.Specifications
 {
-    internal class EndUserWithDriverSpecification:BaseSpacification<EndUser,int>
+    internal class EndUserWithDriverSpecification : BaseSpacification<EndUser, int>
     {
-        public EndUserWithDriverSpecification():base(null)
+        public EndUserWithDriverSpecification(EndUserQueryParams queryParams)
+            : base(u =>
+                (string.IsNullOrEmpty(queryParams.Search) || u.FullName.ToLower().Contains(queryParams.Search.ToLower()))
+            )
         {
-            AddIncludeExp(u=> u.Driver_EndUser!.Driver!);
+
+            AddIncludeString("DriverRequests.Driver");
+
+            switch (queryParams.Sort)
+            {
+                case SortedInfo.CreatedAtAsc:
+                    AddOrderByAsc(u => u.CreateAt);
+                    break;
+                case SortedInfo.CreatedAtDesc:
+                    AddOrderByDesc(u => u.CreateAt);
+                    break;
+                case SortedInfo.NameAsc:
+                    AddOrderByAsc(u => u.FullName);
+                    break;
+                case SortedInfo.NameDesc:
+                    AddOrderByDesc(u => u.FullName);
+                    break;
+                default:
+                    AddOrderByDesc(u => u.Id);
+                    break;
+            }
+
+            AppyPaginations(queryParams.PageSize, queryParams.PageIndex);
         }
-        public EndUserWithDriverSpecification(int id):base(u=>u.Id == id)
+
+        public EndUserWithDriverSpecification(int id) : base(u => u.Id == id)
         {
-            AddIncludeExp(u=> u.Driver_EndUser!.Driver!);
+
+            AddIncludeString("DriverRequests.Driver");
         }
     }
 }

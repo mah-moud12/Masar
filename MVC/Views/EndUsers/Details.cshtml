@@ -1,0 +1,100 @@
+﻿@model UserDTO
+@{
+    Layout = "_LayoutDashboard";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/user-details-modal.css" />
+}
+
+<div class="profile-container">
+    <div class="profile-card">
+
+        <div class="profile-header">
+            <div class="profile-img-container">
+                 @if(Model.Photo is null)
+                {
+                    <img src="~/images/icon/UserNonPhoto.jpg" onerror="this.src='https://ui-avatars.com/api/?name=@Model.FullName&background=22c55e&color=fff'" />
+                }
+                @if (Model.Photo is not null)
+                {
+                     <img src="~/images/EndUsers/@Model.Photo" onerror="this.src='https://ui-avatars.com/api/?name=@Model.FullName&background=22c55e&color=fff'" />
+                }
+            </div>
+            <h2>@Model.FullName</h2>
+            <div class="plan-badge">
+                @(Model.AccountStatus.ToString() == "Active" ? "Active Account" : "Inactive Account")
+            </div>
+        </div>
+
+        <div class="info-grid">
+
+            <div class="info-item">
+                <div class="info-content">
+                    <label>Email Address</label>
+                    <p>@(string.IsNullOrEmpty(Model.Email) ? "Not Provided" : Model.Email)</p>
+                </div>
+            </div>
+
+            <div class="info-row">
+                <div class="info-item">
+                    <div class="info-content">
+                        <label>Phone Number</label>
+                        <p>@(string.IsNullOrEmpty(Model.Phone) ? "Not Provided" : Model.Phone)</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-content">
+                        <label>Role / Gender</label>
+                        <p>@Model.Role </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-row">
+                <div class="info-item">
+                    <div class="info-content">
+                        <label>Date of Birth</label>
+                        <p>@(Model.DateOfBirth.Year < 1900 ? "N/A" : Model.DateOfBirth.ToString("dd / MM / yyyy"))</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-content">
+                        <label>Joined Since</label>
+                        <p>@(Model.JoinDate.Year < 2000 ? "N/A" : Model.JoinDate.ToString("dd MMM yyyy"))</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-content">
+                    <label>Residential Address</label>
+                    <p>@($"{Model.Country}, {Model.City}, {Model.Street}")</p>
+                </div>
+            </div>
+
+            <div class="info-row">
+                <div class="info-item">
+                    <div class="info-content">
+                        <label>Total Trips</label>
+                        <p>@Model.CountTrip</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-content">
+                        <label>Last Driver</label>
+                        <p>@(string.IsNullOrEmpty(Model.DriverName) ? "None" : Model.DriverName)</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="profile-footer">
+            <a asp-controller="EndUsers" asp-action="Index" class="btn-back">Back to Directory</a>
+            <a asp-action="Edit" asp-route-id="@Model.Id" class="btn-edit">Edit Profile</a>
+
+        </div>
+
+    </div>
+</div>

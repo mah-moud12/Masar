@@ -7,16 +7,15 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Linq.Expressions;
-using System.Text;
 using System.Threading.Tasks;
 
 namespace Masar.Persistence.Repostories
 {
-    public class NotificationRepository:GenericRepository<Notification,int> ,INotificationRepository
+    public class NotificationRepository : GenericRepository<Notification, int>, INotificationRepository
     {
         private readonly MasarDbContext _dbContext;
 
-        public NotificationRepository(MasarDbContext dbContext):base(dbContext)
+        public NotificationRepository(MasarDbContext dbContext) : base(dbContext)
         {
             _dbContext = dbContext;
         }
@@ -26,7 +25,7 @@ namespace Masar.Persistence.Repostories
             return await _dbContext.Notifications.CountAsync(predicate);
         }
 
-        public async Task<bool> IsNotificationDuplicateAsync(string receiverId, NotificationType type, string targetId)
+        public async Task<bool> IsNotificationDuplicateAsync(int receiverId, NotificationType type, string targetId)
         {
             return await _dbContext.Notifications
                 .AnyAsync(n => n.ReceiverId == receiverId
@@ -34,13 +33,13 @@ namespace Masar.Persistence.Repostories
                             && n.TargetId == targetId
                             && n.IsRead == false);
         }
-        public async Task<IEnumerable<Notification>> GetUserNotificationsAsync(string userId)
+
+        public async Task<IEnumerable<Notification>> GetUserNotificationsAsync(int userId)
         {
             return await _dbContext.Notifications
                 .Where(n => n.ReceiverId == userId)
                 .OrderByDescending(n => n.Sent_At)
                 .ToListAsync();
         }
-
     }
 }

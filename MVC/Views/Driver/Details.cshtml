@@ -1,0 +1,227 @@
+﻿@{
+    ViewData["Title"] = "Driver Profile";
+    Layout = "_LayoutDashboard";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/style_form_driver.css">
+}
+
+<header class="page-header">
+    <div class="header-flex">
+        <div>
+            <div class="title-with-id">
+                <h1 id="pageTitle">Driver Profile</h1>
+                <span class="driver-id-badge">ID: #MS-9942</span>
+            </div>
+            <p id="pageSubTitle">View and manage details of the registered driver</p>
+        </div>
+        <div class="header-actions">
+            <button type="button" id="editBtn" class="btn-edit">Edit Driver</button>
+            <button type="button" id="deleteBtn" class="btn-delete">Delete</button>
+            <button type="submit" form="driverForm" id="saveBtn" class="btn-save hidden">Update & Save</button>
+            <button type="button" id="cancelBtn" class="btn-cancel hidden">Cancel</button>
+        </div>
+    </div>
+</header>
+
+<form id="driverForm" class="form-layout">
+    <div class="card info-card">
+        <div class="card-header"><h3>Personal Information</h3></div>
+        <div class="input-grid">
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" value="Ahmed Mohamed Ali" disabled required>
+            </div>
+            <div class="input-group">
+                <label>Phone Number</label>
+                <input type="tel" value="+20 100 123 4567" disabled required>
+            </div>
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" value="ahmed.driver@masar.com" disabled required>
+            </div>
+            <div class="input-group">
+                <label>Date of Birth</label>
+                <input type="date" value="1992-05-15" disabled>
+            </div>
+            <div class="input-group full-width">
+                <label>City</label>
+                <select disabled required>
+                    <option value="cairo" selected>Cairo</option>
+                    <option value="giza">Giza</option>
+                    <option value="alex">Alexandria</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <div class="card info-card">
+        <div class="card-header"><h3>Vehicle & License Details</h3></div>
+        <div class="input-grid">
+            <div class="input-group">
+                <label>Vehicle Type</label>
+                <select disabled>
+                    <option value="sedan" selected>Sedan</option>
+                    <option value="suv">SUV</option>
+                    <option value="van">Van</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>Car Model</label>
+                <input type="text" value="Toyota Corolla" disabled>
+            </div>
+            <div class="input-group">
+                <label>Year</label>
+                <input type="number" value="2024" disabled>
+            </div>
+            <div class="input-group">
+                <label>License Plate</label>
+                <input type="text" value="ABC 1234" disabled>
+            </div>
+            <div class="input-group">
+                <label>License Number</label>
+                <input type="text" value="123456789" disabled>
+            </div>
+            <div class="input-group">
+                <label>Expiry Date</label>
+                <input type="date" value="2027-10-15" disabled>
+            </div>
+        </div>
+    </div>
+
+    <div class="card info-card full-width">
+        <div class="card-header"><h3>Required Documents</h3></div>
+        <div class="upload-grid">
+            <div class="upload-item">
+                <label>Personal Photo</label>
+                <div class="file-display-area">
+                    <button type="button" class="change-btn">Change</button>
+                    <span class="file-name">profile_img.jpg</span>
+                </div>
+                <input type="file" class="hidden" disabled>
+            </div>
+            <div class="upload-item">
+                <label>National ID (Card ID)</label>
+                <div class="file-display-area">
+                    <button type="button" class="change-btn">Change</button>
+                    <span class="file-name">id_card.pdf</span>
+                </div>
+                <input type="file" class="hidden" disabled>
+            </div>
+            <div class="upload-item">
+                <label>Driver License Photo</label>
+                <div class="file-display-area">
+                    <button type="button" class="change-btn">Change</button>
+                    <span class="file-name">driver_lic.jpg</span>
+                </div>
+                <input type="file" class="hidden" disabled>
+            </div>
+            <div class="upload-item">
+                <label>Car License Photo</label>
+                <div class="file-display-area">
+                    <button type="button" class="change-btn">Change</button>
+                    <span class="file-name">car_lic.jpg</span>
+                </div>
+                <input type="file" class="hidden" disabled>
+            </div>
+            <div class="upload-item">
+                <label>Drug Test Result</label>
+                <div class="file-display-area">
+                    <button type="button" class="change-btn">Change</button>
+                    <span class="file-name">drug_test.pdf</span>
+                </div>
+                <input type="file" class="hidden" disabled>
+            </div>
+            <div class="upload-item">
+                <label>Criminal Record</label>
+                <div class="file-display-area">
+                    <button type="button" class="change-btn">Change</button>
+                    <span class="file-name">criminal_rec.pdf</span>
+                </div>
+                <input type="file" class="hidden" disabled>
+            </div>
+        </div>
+    </div>
+
+    <div class="card info-card full-width">
+        <div class="card-header"><h3>Driving Experience</h3></div>
+        <div class="input-group">
+            <textarea rows="4" disabled>More than 5 years of professional driving experience across major cities and inter-city routes.</textarea>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('driverForm');
+            const inputs = form.querySelectorAll('input, select, textarea');
+            const editBtn = document.getElementById('editBtn');
+            const saveBtn = document.getElementById('saveBtn');
+            const cancelBtn = document.getElementById('cancelBtn');
+            const deleteBtn = document.getElementById('deleteBtn');
+            const pageTitle = document.getElementById('pageTitle');
+
+            // تفعيل وضع التعديل
+            editBtn.addEventListener('click', () => {
+                inputs.forEach(input => {
+                    input.disabled = false;
+                });
+
+                editBtn.classList.add('hidden');
+                deleteBtn.classList.add('hidden');
+                saveBtn.classList.remove('hidden');
+                cancelBtn.classList.remove('hidden');
+                pageTitle.innerText = "Editing Driver Profile...";
+            });
+
+            // إلغاء التعديل والرجوع للحالة الأصلية
+            cancelBtn.addEventListener('click', () => {
+                if(confirm("Are you sure you want to discard all changes?")) {
+                    window.location.reload();
+                }
+            });
+
+            // حذف السائق
+            deleteBtn.addEventListener('click', () => {
+                if(confirm("CRITICAL: Are you sure you want to delete this driver permanently?")) {
+                    alert("Driver #MS-9942 has been deleted.");
+                    // يمكنك تغيير المسار للمسار الصحيح لديك
+                    window.location.href = "/Drivers/Index";
+                }
+            });
+
+            // ربط أزرار "Change" بحقول الملفات المخفية
+            document.querySelectorAll('.change-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const fileInput = this.closest('.upload-item').querySelector('input[type="file"]');
+                    if (!fileInput.disabled) {
+                        fileInput.click();
+                    }
+                });
+            });
+
+            // تحديث اسم الملف عند اختيار ملف جديد
+            document.querySelectorAll('input[type="file"]').forEach(input => {
+                input.addEventListener('change', function() {
+                    if (this.files && this.files.length > 0) {
+                        const fileName = this.files[0].name;
+                        const fileNameSpan = this.closest('.upload-item').querySelector('.file-name');
+                        if (fileNameSpan) {
+                            fileNameSpan.innerText = fileName;
+                            fileNameSpan.style.color = "#2e7d32";
+                        }
+                    }
+                });
+            });
+
+            // حفظ البيانات
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                alert("Changes saved successfully!");
+                window.location.reload();
+            });
+        });
+    </script>
+}

@@ -58,6 +58,7 @@ namespace Masar.Services
             
             var newReport = _mapper.Map<ReportCreateDTO, Report>(reportDTO);
             newReport.EndUser_Id = userId;
+            newReport.Admin_Id = null;
             newReport.ReportStatus = Domain.Enums.ReportStatus.Pending;
             await _unitOfWork.GetGenericRepository<Report, int>().AddAsync(newReport);
             return await _unitOfWork.SaveChangesAsync() > 0;

@@ -29,7 +29,37 @@ namespace Masar.Services
             this.userManager = userManager;
             _notificationService = notificationService;
         }
+        public async Task<IEnumerable<GetCaregiverInviteDTO>> GetPendingInvitesAsync(int caregiverId)
+        {
+            var inviteRepo = _unitOfWork.GetGenericRepository<CaregiverInvite, int>();
+            var userRepo = _unitOfWork.GetGenericRepository<EndUser, int>();
 
+            var pendingInvites = await inviteRepo.GetAllAsync(i =>
+                i.CaregiverId == caregiverId &&
+                i.Status == InviteStatus.Pending
+            );
+
+            if (!pendingInvites.Any())
+                return Enumerable.Empty<GetCaregiverInviteDTO>();
+            var endUserIds = pendingInvites.Select(i => i.EndUserId).Distinct().ToList();
+
+            var endUsers = await userRepo.GetAllAsync(u => endUserIds.Contains(u.Id));
+
+            var result = pendingInvites.Select(i =>
+            {
+                var user = endUsers.FirstOrDefault(u => u.Id == i.EndUserId);
+
+                return new GetCaregiverInviteDTO
+                {
+                    InviteId = i.Id,
+                    EndUserName = user?.FullName ?? "Unknown", 
+                    Relation = i.Relation.ToString(),
+                    CreatedAt = i.CreateAt 
+                };
+            });
+
+            return result;
+        }
         public async Task<bool> SendInviteAsync(int EndUserId, InviteCaregiverDTO inviteCaregiver)
         {
             var caregiverRepo = _unitOfWork.GetGenericRepository<Caregiver, int>();
@@ -69,7 +99,7 @@ namespace Masar.Services
                 {
                     Title = "New Caregiver Invitation",
                     Content = $"You have received a new invitation to be a caregiver.",
-                    ReceiverId = caregiverIdentity.Id, 
+                    ReceiverId = caregiver.Id, 
                     Type = Shared.Enums.NotificationType.CaregiverInviteReceived, 
                     TargetId = invite.Id.ToString()
                 });
@@ -80,6 +110,7 @@ namespace Masar.Services
         public async Task AcceptInviteAsync(int inviteId)
         {
             var inviteRepo = _unitOfWork.GetGenericRepository<CaregiverInvite, int>();
+            var liveSharedRepo = _unitOfWork.LiveSharedRepository;
 
             var invite = await inviteRepo.GetByIdAsync(inviteId);
             if (invite is null) throw new InviteNotFound(inviteId);
@@ -88,20 +119,27 @@ namespace Masar.Services
                 throw new InvalidOperation($"Cannot accept this invite. Current status is: {invite.Status}");
 
             invite.Status = InviteStatus.Accepted;
-
             inviteRepo.Update(invite);
+
+            var liveSharedRecord = new LiveShared
+            {
+                EndUser_Id = invite.EndUserId,
+                Cav_Id = invite.CaregiverId,
+                Relation = invite.Relation
+            };
+
+            await liveSharedRepo.AddAsync(liveSharedRecord);
+
             var result = await _unitOfWork.SaveChangesAsync() > 0;
 
             if (!result)
-                throw new InvalidOperation("Failed to update invite status in the database.");
-
-            var enUser = await _unitOfWork.GetGenericRepository<EndUser, int>().GetByIdAsync(invite.EndUserId);
+                throw new InvalidOperation("Failed to update invite status or create shared record in the database.");
 
             var notificationDto = new SendNotificationDTO
             {
                 Title = "Invitation Accepted",
-                Content = $"Your invitation has been accepted by the caregiver.",
-                ReceiverId = enUser!.ApplicationUserId, 
+                Content = $"Your invitation has been accepted by the caregiver. You are now connected.",
+                ReceiverId = invite.EndUserId,
                 Type = Shared.Enums.NotificationType.CaregiverInviteAccepted,
                 TargetId = inviteId.ToString()
             };
@@ -132,7 +170,7 @@ namespace Masar.Services
             {
                 Title = "Invitation Rejected",
                 Content = "Unfortunately, the caregiver has declined your invitation.",
-                ReceiverId = enUser!.ApplicationUserId, 
+                ReceiverId = invite.Id, 
                 Type = Shared.Enums.NotificationType.CaregiverInviteRejected,
                 TargetId = inviteId.ToString()
             };

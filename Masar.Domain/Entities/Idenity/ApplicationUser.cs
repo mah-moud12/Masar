@@ -11,5 +11,6 @@ namespace Masar.Domain.Entities.Idenity
     {
         public string FullName { get; set; } = default!;
         public virtual ICollection<Notification> Notifications { get; set; } = new HashSet<Notification>();
+        public DateTime? LastActivityDate { get; set; }
     }
 }

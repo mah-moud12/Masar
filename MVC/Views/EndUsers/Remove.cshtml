@@ -1,0 +1,194 @@
+﻿<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+@{
+    ViewData["Title"] = "Remove Member";
+    Layout = "_LayoutDashboard";
+}
+
+<style>
+    :root {
+        --masar-green: #238636;
+        --masar-red: #cf222e;
+        --masar-light-bg: #f6f8fa;
+        --masar-white: #ffffff;
+        --masar-text: #1f2328;
+    }
+
+    .delete-page-wrapper {
+        min-height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: var(--masar-light-bg);
+        padding: 20px;
+    }
+
+    .light-delete-card {
+        background-color: var(--masar-white);
+        border-radius: 20px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        border: 1px solid rgba(207, 34, 46, 0.2);
+        max-width: 600px;
+        width: 100%;
+        padding: 40px;
+        animation: fadeInDown 0.5s ease;
+    }
+
+    .warning-icon-container {
+        margin-bottom: 25px;
+    }
+
+    .warning-icon-main {
+        font-size: 5rem;
+        color: var(--masar-red);
+        animation: pulse infinite 2s;
+        display: inline-block;
+    }
+
+    .light-delete-card h2 {
+        color: var(--masar-text);
+        font-weight: 800;
+        font-size: 1.8rem;
+        margin-bottom: 15px;
+    }
+
+    .delete-description {
+        color: #57606a;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        margin-bottom: 30px;
+    }
+
+    .danger-notice-box {
+        background-color: #fff8f8;
+        border: 1px solid rgba(207, 34, 46, 0.3);
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 35px;
+        text-align: left;
+    }
+
+        .danger-notice-box strong {
+            color: var(--masar-red);
+            display: block;
+            margin-bottom: 5px;
+            font-size: 1.1rem;
+        }
+
+        .danger-notice-box p {
+            color: #6e7781;
+            margin-bottom: 0;
+            font-size: 0.95rem;
+        }
+
+    .action-buttons-group {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .btn-keep {
+        background-color: var(--masar-green);
+        color: white !important;
+        border: none;
+        border-radius: 10px;
+        padding: 14px 30px;
+        font-weight: 700;
+        font-size: 1rem;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex: 1;
+        justify-content: center;
+    }
+
+        .btn-keep:hover {
+            background-color: #2ea043;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(35, 134, 54, 0.3);
+        }
+
+    .btn-remove-final {
+        background-color: transparent;
+        color: var(--masar-red) !important;
+        border: 2px solid var(--masar-red);
+        border-radius: 10px;
+        padding: 14px 30px;
+        font-weight: 700;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        flex: 1;
+        justify-content: center;
+    }
+
+        .btn-remove-final:hover {
+            background-color: var(--masar-red);
+            color: white !important;
+            transform: translateY(-2px);
+        }
+
+    .footer-note {
+        margin-top: 30px;
+        color: #8b949e;
+        font-size: 0.85rem;
+    }
+
+    @@keyframes pulse {
+        0% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.05);
+        }
+
+        100% {
+            transform: scale(1);
+        }
+    }
+</style>
+
+<div class="delete-page-wrapper">
+    <div class="light-delete-card text-center">
+
+        <div class="warning-icon-container">
+            <i class="bi bi-exclamation-triangle-fill warning-icon-main"></i>
+        </div>
+
+        <h2>Critical Action</h2>
+        <p class="delete-description">
+            You are about to <span class="fw-bold text-danger">permanently delete</span> this user account from the system.
+        </p>
+
+        <div class="danger-notice-box">
+            <div class="d-flex align-items-start gap-3">
+                <i class="bi bi-shield-exclamation fs-3" style="color: var(--masar-red);"></i>
+                <div>
+                    <strong>Final Warning:</strong>
+                    <p>This action will erase all associated records, history, and profile data. Once confirmed, this data cannot be recovered.</p>
+                </div>
+            </div>
+        </div>
+
+        <form asp-action="RemoveUser" asp-route-id="@ViewContext.RouteData.Values["id"]" method="post">
+            <div class="action-buttons-group">
+                <a asp-controller="EndUsers" asp-action="Index" class="btn-keep">
+                    <i class="bi bi-check-circle"></i> NO, KEEP IT
+                </a>
+
+                <button type="submit" class="btn-remove-final">
+                    <i class="bi bi-trash3"></i> YES, DELETE
+                </button>
+            </div>
+        </form>
+
+        <div class="footer-note">
+            <i class="bi bi-info-circle me-1"></i> This action is logged for security purposes.
+        </div>
+    </div>
+   
+</div>      

@@ -9,6 +9,7 @@ namespace Masar.Shared.Enums
     public enum AccountStatus
     {
         Active = 1,
+        Pendding = 2,
         Suspended,
         Disabled
     }

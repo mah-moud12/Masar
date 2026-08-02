@@ -15,11 +15,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\Masar.Persistence\Masar.Persistence.csproj" />
-    <ProjectReference Include="..\Masar.Services\Masar.Services.csproj" />
-    <ProjectReference Include="..\Masar.Services Abstraction\Masar.Services Abstraction.csproj" />
-    <ProjectReference Include="..\Masar.Domain\Masar.Domain.csproj" />
-    <ProjectReference Include="..\Masar.Shared\Masar.Shared.csproj" />
+    <ProjectReference Include="..\WebApplication1\WebApplication1.csproj" />
   </ItemGroup>
 
 </Project>

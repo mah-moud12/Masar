@@ -1,0 +1,48 @@
+﻿@model UserRoleViewModel
+@{
+    ViewData["Title"] = "Manage User Roles";
+    Layout = "_LayoutDashboard";
+}
+<link rel="stylesheet" href="~/css/EditUserRole.css" />
+
+<div class="manage-roles-wrapper">
+    <div class="roles-edit-header">
+        <h1>Edit User Permissions</h1>
+        <p>Managing access for: <strong>@Model.UserName</strong></p>
+    </div>
+
+    <div class="manage-roles-card">
+        <form method="post" asp-action="Edit">
+            <input asp-for="@Model.UserId" hidden />
+
+            <div class="user-info-section">
+                <label asp-for="UserName" class="field-label">Account Username</label>
+                <input asp-for="UserName" class="readonly-input" readonly />
+            </div>
+
+            <div class="roles-selection-section">
+                <h3>System Roles</h3>
+                <div class="roles-grid">
+                    @for (int i = 0; i < Model.Roles.Count; i++)
+                    {
+                        <div class="role-checkbox-item">
+                            <input asp-for="@Model.Roles[i].RoleId" hidden />
+                            <input asp-for="@Model.Roles[i].Name" hidden />
+
+                            <label class="checkbox-container">
+                                <input type="checkbox" asp-for="@Model.Roles[i].IsSelected" />
+                                <span class="checkmark"></span>
+                                <span class="role-name">@Model.Roles[i].Name</span>
+                            </label>
+                        </div>
+                    }
+                </div>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-save-roles">Update Permissions</button>
+                <a asp-action="Index" class="btn-cancel-back">Return to Users</a>
+            </div>
+        </form>
+    </div>
+</div>

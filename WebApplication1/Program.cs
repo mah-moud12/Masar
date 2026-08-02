@@ -1,3 +1,4 @@
+using GymManagmentBLL.Services.AttachmentService;
 using Masar.Domain.Contract;
 using Masar.Domain.Entities.Idenity;
 using Masar.Persistence.Data.DbContexts;
@@ -42,10 +43,25 @@ namespace WebApplication1
             builder.Services.AddScoped<ICacheServices, CacheServices>();
             builder.Services.AddAutoMapper(X => X.AddProfile<MapperUser>());
             builder.Services.AddAutoMapper(X => X.AddProfile<MapperDriver>());
+            builder.Services.AddAutoMapper(X => X.AddProfile<MappingTrip>());
+            builder.Services.AddAutoMapper(X => X.AddProfile<MapperReport>());
             builder.Services.AddScoped<IDataIntializer, DataIntializer>();
             builder.Services.AddScoped<INotificationRepository, NotificationRepository>();
+            builder.Services.AddScoped<ILiveSharedRepository, LiveSharedRepository>();
+            builder.Services.AddScoped<ICaregiverInviteServices, CaregiverInviteServices>();
             builder.Services.AddScoped<INotificationService, NotificationService>();
+            builder.Services.AddScoped<IAttachmentService, AttachmentService>();
+            builder.Services.AddScoped<ITripService, TripService>();
+            builder.Services.AddScoped<ISOSService, SOSService>();
+            builder.Services.AddScoped<ISOSHubService, SOSHubService>();
+            builder.Services.AddScoped<IReportServices, ReportServices>();
+            builder.Services.AddScoped<ICaregiverServices, CaregiverServices>();
             builder.Services.AddScoped<Masar.Services_Abstraction.IAuthenticationService, Masar.Services.AuthenticationService>();
+
+            builder.Services.AddSignalR();
+            builder.Services.AddScoped<ITripHubService, TripHubService>();
+
+
             //builder.Services.AddScoped<, AuthenticationService>();
 
             builder.Services.AddIdentityCore<ApplicationUser>()
@@ -65,7 +81,7 @@ namespace WebApplication1
             builder.Services.AddAuthentication(opt =>
             {
                 opt.DefaultAuthenticateScheme = JwtBearerDefaults.AuthenticationScheme;
-                opt.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme;
+                opt.DefaultChallengeScheme = JwtBearerDefaults.AuthenticationScheme; // ده لو unauthorize 
             }).AddJwtBearer(opt =>
             {
                 opt.TokenValidationParameters = new TokenValidationParameters()
@@ -81,6 +97,7 @@ namespace WebApplication1
             #endregion
 
             var app = builder.Build();
+            app.MapHub<TripHub>("/tripHub");
             #region DataSeed - Apply Migrations
 
             await app.MigrateDatabaseAsync();

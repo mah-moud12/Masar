@@ -1,4 +1,5 @@
-﻿using Masar.Shared.IdentityDTOs;
+﻿using Masar.Shared.DriverModel;
+using Masar.Shared.IdentityDTOs;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -11,5 +12,7 @@ namespace Masar.Services_Abstraction
     {
         public Task<AuthResponseDTO> LoginAsync(LoginDTO loginDTO);
         public Task<AuthResponseDTO> RegisterAsync(RegisterDTO registerDTO);
+        public Task<bool> SubmitDriverRequestAsync(CreateDriverDTO createDTO);
+
     }
 }

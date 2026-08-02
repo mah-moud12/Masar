@@ -1,0 +1,164 @@
+﻿@using Masar.Shared.UserModel
+@model IEnumerable<UserDTO>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+@{
+    ViewData["Title"] = "Users Management";
+    Layout = "_LayoutDashboard";
+    var countOfEndUsers = ViewBag.CountOfEndUsers;
+    var activeToday = ViewBag.ActiveUsers;
+    var inactiveUsers = ViewBag.InactiveUsers;
+    var countCaregiver = ViewBag.CountOfCaregivers;
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/style_Users_Management.css">
+}
+
+@if (TempData["Successed Message"] is not null)
+{
+    <div id="Alert" class="alert alert-success alert-dismissible fade show d-flex align-items-center mt-3 animate__animated animate__fadeInRight"
+         style="background: rgba(35, 134, 54, 0.2); border: 1px solid #ffffff; color: #238636;">
+        <i class="bi bi-check-circle-fill me-2 fs-5"></i>
+        <div>@TempData["Successed Message"]</div>
+        <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+@if (TempData["Error Message"] is not null)
+{
+    <div id="Alert" class="alert alert-danger alert-dismissible fade show d-flex align-items-center mt-3 animate__animated animate__fadeInRight"
+         style="background: rgba(248, 81, 73, 0.15); border: 1px solid #f85149; color: #ff7b72;">
+        <i class="bi bi-exclamation-triangle-fill me-2 fs-5"></i>
+        <div>@TempData["Error Message"]</div>
+        <button type="button" class="btn-close btn-close-white ms-auto" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+<header>
+    <h1>End Users Management</h1>
+    <p>Manage user accounts and companions</p>
+</header>
+
+<section class="stats-grid">
+    <div class="card">
+        <div class="card-info">
+            <span>Total Users</span>
+            <h3>@countOfEndUsers</h3>
+        </div>
+        <div><img src="~/All Photo/icon/user-okay.png" alt=""></div>
+    </div>
+    <div class="card">
+        <div class="card-info">
+            <span>Active Today</span>
+            <h3>@activeToday</h3>
+        </div>
+        <div><img src="~/All Photo/icon/caver.png" alt=""></div>
+    </div>
+    <div class="card">
+        <div class="card-info">
+            <span>Companions</span>
+            <h3>@countCaregiver</h3>
+        </div>
+        <div><img src="~/All Photo/icon/user-okay.png" alt=""></div>
+    </div>
+    <div class="card">
+        <div class="card-info">
+            <span>Inactive Users</span>
+            <h3>@inactiveUsers</h3>
+        </div>
+        <div><img src="~/All Photo/icon/user-false.png" alt=""></div>
+    </div>
+</section>
+
+<section class="table-container">
+    <div class="table-header">
+        <h3>All Users</h3>
+        <form method="get" asp-action="Index" class="table-actions">
+            <input type="hidden" name="PageIndex" value="1" />
+            <input type="text" name="Search" value="@ViewBag.SearchTerm" placeholder="Search by name..." onchange="this.form.submit()">
+            
+            <select name="Sort" class="sort-dropdown" onchange="this.form.submit()">
+                <option value="" disabled selected="@(ViewBag.CurrentSort == null)">Sort by...</option>
+                <option value="CreatedAtDesc" selected="@(ViewBag.CurrentSort?.ToString() == "CreatedAtDesc")">Newest Date</option>
+                <option value="CreatedAtAsc" selected="@(ViewBag.CurrentSort?.ToString() == "CreatedAtAsc")">Oldest Date</option>
+                <option value="UpdatedAtDesc" selected="@(ViewBag.CurrentSort?.ToString() == "UpdatedAtDesc")">Recently Updated</option>
+            </select>
+            
+            <a asp-controller="EndUsers" asp-action="Create" class="btn-add">Add</a>
+        </form>
+    </div>
+
+    <div style="overflow-x: auto; width: 100%;">
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Status</th>
+                    <th>Join Date</th>
+                    <th>Trips</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="userTable">
+                @foreach(var user in Model)
+                {
+                    <tr>
+                        <td>@user.FullName</td>
+                        <td>@user.Email</td>
+                        <td><span class="status active">@user.AccountStatus.ToString()</span></td>
+                        <td>@user.JoinDate.ToShortDateString()</td>
+                        <td>@user.CountTrip</td>
+                        <td>
+                            <div class="action-group" style="display: flex; gap: 5px;">
+                                <a class="action-btn-view" asp-action="Details" asp-route-Id="@user.Id" style="text-decoration: none;">View</a>
+                                <a class="action-btn-view" asp-action="Edit" asp-route-id="@user.Id" style="text-decoration: none;">Edit</a>
+                                <a class="action-btn-view text-danger" asp-action="Remove" asp-route-id="@user.Id" style="text-decoration: none;">Delete</a>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="pagination">
+        <div class="pagination-text">
+            Showing Page @ViewBag.CurrentPage of @ViewBag.TotalPages (@ViewBag.TotalItems entries)
+        </div>
+
+        <div class="pagination-controls">
+            @for (int i = 1; i <= ViewBag.TotalPages; i++)
+            {
+                <a href="?PageIndex=@i&Search=@ViewBag.SearchTerm&Sort=@ViewBag.CurrentSort"
+                   class="page-number @(i == ViewBag.CurrentPage ? "active" : "")">
+                    @i
+                </a>
+            }
+
+            @if (ViewBag.CurrentPage < ViewBag.TotalPages)
+            {
+                <a href="?PageIndex=@(ViewBag.CurrentPage + 1)&Search=@ViewBag.SearchTerm&Sort=@ViewBag.CurrentSort"
+                   class="next-arrow">
+                    ❯
+                </a>
+            }
+        </div>
+    </div>
+</section>
+
+@section Scripts {
+    <script src="~/js/script_Users_Management.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const alertBox = document.getElementById("Alert");
+            if (alertBox) {
+                setTimeout(() => {
+                    alertBox.classList.replace('animate__fadeInRight', 'animate__fadeOutRight');
+                    setTimeout(() => alertBox.remove(), 1000);
+                }, 2000);
+            }
+        });
+    </script>
+}

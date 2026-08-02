@@ -12,8 +12,9 @@ namespace Masar.Services_Abstraction
         public Task<IEnumerable<DriverDTO>?> GetAllDriverAsync();
         public Task<DriverDTO?> GetDriverDetailsAsync(int id);
         public Task<bool> AddDriverAsync(CreateDriverDTO createDTO);
-        public Task<bool> UpdateDriverAsync(int id, DriverUpdateViewModelDTO DriverUpdateView);
         public Task<DriverUpdateViewModelDTO?> GetDriverTOUpdateAsync(int id);
+        public Task<bool> UpdateDriverAsync(int id, DriverUpdateViewModelDTO DriverUpdateView);
+        Task<bool> UpdateVehicleDetailsAsync(int id, UpdateVehicleDetailsDTO vehicleDetailsDTO);
         public Task<bool> DeleteDriverAsync(int id);
     }
 }

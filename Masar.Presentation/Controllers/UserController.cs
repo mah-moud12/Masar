@@ -1,5 +1,6 @@
 ﻿using Masar.Presentation.Attributes;
 using Masar.Services_Abstraction;
+using Masar.Shared;
 using Masar.Shared.Invite;
 using Masar.Shared.UserModel;
 using Microsoft.AspNetCore.Authorization;
@@ -29,9 +30,9 @@ namespace Masar.Presentation.Controllers
         [HttpGet]
         [Authorize]
         //[RedisAtrribute]
-        public async Task<ActionResult<IEnumerable<UserDTO>>> GetAllUser()
+        public async Task<ActionResult<IEnumerable<UserDTO>>> GetAllUser([FromQuery] EndUserQueryParams queryParams)
         {
-            var users = await _userServices.GetAllUserAsync();
+            var users = await _userServices.GetAllUserAsync(queryParams);
             return Ok(users);
         }
         [HttpGet("{id}")]

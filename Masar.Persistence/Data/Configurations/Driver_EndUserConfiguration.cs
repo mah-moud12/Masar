@@ -9,11 +9,21 @@ using System.Threading.Tasks;
 
 namespace Masar.Persistence.Data.Configurations
 {
-    internal class Driver_EndUserConfiguration : IEntityTypeConfiguration<Driver_EndUser>
+    internal class Driver_EndUserConfiguration : IEntityTypeConfiguration<Trip>
     {
-        public void Configure(EntityTypeBuilder<Driver_EndUser> builder)
+        public void Configure(EntityTypeBuilder<Trip> builder)
         {
-            builder.HasKey(X => new { X.Driver_Id, X.EndUser_Id });
+            builder.HasKey(t => t.Id);
+
+            builder.HasOne(t => t.EndUser)
+                   .WithMany(u => u.DriverRequests) 
+                   .HasForeignKey(t => t.EndUserId)
+                   .OnDelete(DeleteBehavior.Restrict); 
+
+            builder.HasOne(t => t.Driver)
+                   .WithMany(d => d.EndUserRequests) 
+                   .IsRequired(false)
+                   .OnDelete(DeleteBehavior.Restrict);
         }
     }
 }

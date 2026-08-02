@@ -12,16 +12,19 @@ namespace Masar.Shared.Enums
         CaregiverInviteAccepted = 2,  
         CaregiverInviteRejected = 3,  
 
-        TripRequestReceived = 4,
         TripAccepted = 5,             
         DriverArrived = 6,          
-        TripStarted = 7,              
-        TripCompleted = 8,   
+        TripCompleted = 7,  
+        TripCancelled = 8,
+        TripPenning = 9,
+        TripStatusUpdated = 10,
+        TripInProgress = 11,
 
-        EmergencyAlert = 9,         
-        OffRouteAlert = 10,          
 
-        SystemAnnouncement = 11,      
-        AccountUpdate = 12           
+        EmergencyAlert = 12,         
+        OffRouteAlert = 13,          
+        SOSAlert = 14,
+        SystemAnnouncement = 15,      
+        AccountUpdate = 16,
     }
 }

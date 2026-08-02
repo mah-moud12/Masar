@@ -1,0 +1,106 @@
+﻿@model IEnumerable<UserViewModel>
+@{
+    ViewData["Title"] = "Index";
+    Layout = "_LayoutDashboard";
+}
+
+<link rel="stylesheet" href="~/css/users-table.css" />
+
+<style>
+    /* تنسيق سريع لجعل صورة المستخدم داخل الجدول دائرية ومتناسقة */
+    .table-user-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid #eef2f3;
+        vertical-align: middle;
+    }
+
+    .table-icon-fallback {
+        font-size: 2.2rem;
+        color: #198754; /* اللون الأخضر */
+        vertical-align: middle;
+        line-height: 1;
+        display: inline-block;
+    }
+
+    .user-info-cell {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+</style>
+
+<div class="users-container">
+    <h1 class="page-title">All Users</h1>
+
+    @if (Model.Any())
+    {
+        <div class="table-responsive">
+            <table class="table custom-table">
+                <thead>
+                    <tr>
+                        <th>@Html.DisplayNameFor(user => user.Id)</th>
+                        <th>Avatar</th> @* عمود جديد للصورة *@
+                        <th>@Html.DisplayNameFor(user => user.DisplayName)</th>
+                        <th>@Html.DisplayNameFor(user => user.UserName)</th>
+                        <th>@Html.DisplayNameFor(user => user.Email)</th>
+                        <th>@Html.DisplayNameFor(user => user.Roles)</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var user in Model)
+                    {
+                        <tr>
+                            <td>@user.Id</td>
+                            <td>
+                                @{
+
+                                    var photoProp = user.GetType().GetProperty("PersonalPhoto");
+                                    var photoValue = photoProp?.GetValue(user, null) as string;
+
+                                    if (!string.IsNullOrEmpty(photoValue) && !photoValue.StartsWith("/") && !photoValue.StartsWith("http"))
+                                    {
+                                        photoValue = "/images/EndUsers/" + photoValue;
+                                    }
+
+                                    bool hasImage = !string.IsNullOrEmpty(photoValue);
+                                }
+
+                                @if (hasImage)
+                                {
+                                    <img src="@photoValue" class="table-user-avatar"
+                                         onerror="this.style.display='none'; const icon = document.createElement('i'); icon.className='bi bi-person-circle table-icon-fallback'; this.after(icon);"
+                                         alt="User Avatar" />
+                                }
+                                else
+                                {
+                                    <i class="bi bi-person-circle table-icon-fallback"></i>
+                                }
+                            </td>
+                            <td>@user.DisplayName</td>
+                            <td>@user.UserName</td>
+                            <td>@user.Email</td>
+                            <td>@string.Join(", ", user.Roles.ToList())</td>
+                            <td>
+                                <a class="btn custom-btn-edit" asp-action="Edit" asp-route-id="@user.Id">Edit</a>
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">
+            <h2>There are no users yet!</h2>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

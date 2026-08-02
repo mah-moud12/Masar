@@ -11,7 +11,7 @@ namespace Masar.Shared.Notification
     {
         public string Title { get; set; } = default!;
         public string Content { get; set; } = default!;
-        public string ReceiverId { get; set; } = default!;
+        public int ReceiverId { get; set; } = default!;
         public NotificationType Type { get; set; }
         public string? TargetId { get; set; }
     }

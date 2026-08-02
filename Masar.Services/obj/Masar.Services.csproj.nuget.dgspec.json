@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj": {}
+    "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj": {}
   },
   "projects": {
-    "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {
+    "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj",
         "projectName": "Masar.Domain",
-        "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj",
+        "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj",
         "packagesPath": "C:\\Users\\maboy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\obj\\",
+        "outputPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -76,14 +76,14 @@
         }
       }
     },
-    "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj": {
+    "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj",
+        "projectUniqueName": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj",
         "projectName": "Masar.Services Abstraction",
-        "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj",
+        "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj",
         "packagesPath": "C:\\Users\\maboy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services Abstraction\\obj\\",
+        "outputPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services Abstraction\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -105,8 +105,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj": {
-                "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj"
+              "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj": {
+                "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj"
               }
             }
           }
@@ -126,6 +126,12 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Http.Features": {
+              "target": "Package",
+              "version": "[5.0.17, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -146,14 +152,14 @@
         }
       }
     },
-    "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj": {
+    "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj",
+        "projectUniqueName": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj",
         "projectName": "Masar.Services",
-        "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj",
+        "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services\\Masar.Services.csproj",
         "packagesPath": "C:\\Users\\maboy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services\\obj\\",
+        "outputPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -175,11 +181,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {
-                "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj"
+              "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj": {
+                "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Domain\\Masar.Domain.csproj"
               },
-              "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj": {
-                "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj"
+              "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj": {
+                "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Services Abstraction\\Masar.Services Abstraction.csproj"
               }
             }
           }
@@ -229,14 +235,14 @@
         }
       }
     },
-    "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj": {
+    "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj",
+        "projectUniqueName": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj",
         "projectName": "Masar.Shared",
-        "projectPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj",
+        "projectPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Shared\\Masar.Shared.csproj",
         "packagesPath": "C:\\Users\\maboy\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\maboy\\Desktop\\Masar\\WebApplication1\\Masar.Shared\\obj\\",
+        "outputPath": "C:\\Users\\maboy\\Music\\Masar\\WebApplication1\\Masar.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -275,6 +281,12 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Http.Features": {
+              "target": "Package",
+              "version": "[5.0.17, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

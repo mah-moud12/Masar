@@ -16,6 +16,7 @@ namespace Masar.Domain.Entities
 
         #region Caregiver - EndUser
         public ICollection<LiveShared>? EndUsers { get; set; }
+        public ICollection<CaregiverInvite>? CaregiverInvites { get; set; }
         #endregion
         #endregion
     }

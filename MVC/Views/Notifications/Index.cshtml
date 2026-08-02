@@ -1,0 +1,175 @@
+﻿@using Masar.Shared.Notification
+@model IEnumerable<NotificationResultDTO>
+
+@{
+    ViewData["Title"] = "Notifications";
+    Layout = "_LayoutDashboard";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/style_Notifications.css">
+    <style>
+        .noti-user-avatar {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #eef2f3;
+            display: block;
+        }
+
+        .noti-icon-fallback-svg {
+            width: 45px;
+            height: 45px;
+            color: #198754;
+            display: block;
+        }
+
+        .noti-icon {
+            width: 45px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            overflow: hidden;
+            flex-shrink: 0;
+            background: #fff;
+        }
+    </style>
+}
+
+<header class="noti-header">
+    <div class="header-content">
+        <h1>Notifications Center</h1>
+        <p>You have <span id="unread-count-header">@Model.Count(n => !n.IsRead)</span> unread notifications</p>
+    </div>
+</header>
+
+<div class="notifications-container">
+    @if (!Model.Any())
+    {
+        <div class="empty-state">
+            <i class="bi bi-bell-slash"></i>
+            <p>No notifications found at the moment.</p>
+        </div>
+    }
+    else
+    {
+        <div class="notifications-list">
+            @foreach (var noti in Model)
+            {
+                var senderImageProp = noti.GetType().GetProperty("SenderImage");
+                var senderImageValue = senderImageProp?.GetValue(noti, null) as string;
+
+                if (string.IsNullOrEmpty(senderImageValue))
+                {
+                    senderImageValue = ViewData[$"NotiImage_{noti.Id}"] as string;
+                }
+
+                <div class="noti-item @(noti.IsRead ? "" : "unread")" data-id="@noti.Id" data-target="@noti.TargetId" data-type="@noti.Type.ToString()" style="cursor: pointer;">
+                    <div class="noti-icon">
+                        @if (!string.IsNullOrEmpty(senderImageValue))
+                        {
+                            <img src="@senderImageValue" class="noti-user-avatar" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" alt="Sender" />
+                            <svg class="noti-icon-fallback-svg" style="display:none;" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+                                <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z" />
+                            </svg>
+                        }
+                        else
+                        {
+                            <svg class="noti-icon-fallback-svg" viewBox="0 0 16 16" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0z" />
+                                <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1z" />
+                            </svg>
+                        }
+                    </div>
+                    <div class="noti-body">
+                        <div class="noti-top">
+                            <h4 class="noti-title">@noti.Title</h4>
+                            <span class="noti-time">@noti.TimeAgo</span>
+                        </div>
+                        <p class="noti-text">@noti.Content</p>
+                        @if (!string.IsNullOrEmpty(noti.TargetId))
+                        {
+                            <a href="/Notifications/Details?id=@noti.TargetId&type=@noti.Type.ToString()" class="noti-link">View Details</a>
+                        }
+                    </div>
+                    @if (!noti.IsRead)
+                    {
+                        <div class="unread-dot"></div>
+                    }
+                </div>
+            }
+        </div>
+    }
+
+    <div class="pagination">
+        <div class="pagination-text">
+            Showing @Model.Count() entries
+        </div>
+        <div class="pagination-btns">
+            <button class="p-btn" disabled><i class="bi bi-chevron-left"></i></button>
+            <a href="#" class="p-btn active">1</a>
+            <a href="#" class="p-btn">2</a>
+            <button class="p-btn"><i class="bi bi-chevron-right"></i></button>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        document.querySelectorAll('.noti-item').forEach(item => {
+            item.addEventListener('click', function (e) {
+                // منع التكرار إذا تم الضغط مباشرة على رابط View Details الفعلي
+                if (e.target.classList.contains('noti-link')) {
+                    return;
+                }
+
+                const notiId = this.getAttribute('data-id');
+                const targetId = this.getAttribute('data-target');
+                const typeId = this.getAttribute('data-type');
+                const isUnread = this.classList.contains('unread');
+
+                if (isUnread) {
+                    // إنشاء FormData لإرسال الـ ID بشكل متوافق تماماً مع [HttpPost] الخاص بالـ Controller
+                    const formData = new FormData();
+                    formData.append('id', notiId);
+
+                    fetch('/Notifications/MarkAsRead', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(res => res.json())
+                    .then(result => {
+                        if (result.success) {
+                            this.classList.remove('unread');
+                            const dot = this.querySelector('.unread-dot');
+                            if (dot) dot.remove();
+
+                            const countHeader = document.getElementById('unread-count-header');
+                            if (countHeader) {
+                                let currentCount = parseInt(countHeader.innerText);
+                                if (currentCount > 0) countHeader.innerText = currentCount - 1;
+                            }
+
+                            if (typeof loadUnreadCount === "function") {
+                                loadUnreadCount();
+                            }
+
+                            if (targetId && targetId !== "null" && targetId !== "") {
+                                window.location.href = `/Notifications/Details?id=${targetId}&type=${typeId}`;
+                            }
+                        }
+                    })
+                    .catch(err => console.error(err));
+                } else {
+                    if (targetId && targetId !== "null" && targetId !== "") {
+                        window.location.href = `/Notifications/Details?id=${targetId}&type=${typeId}`;
+                    }
+                }
+            });
+        });
+    </script>
+}

@@ -10,8 +10,8 @@ namespace Masar.Services_Abstraction
     public interface INotificationService
     {
         public Task<bool> SendNotificationAsync(SendNotificationDTO notificationDto);
-        public Task<IEnumerable<NotificationResultDTO>> GetUserNotificationsAsync(string userId);
+        public Task<IEnumerable<NotificationResultDTO>> GetUserNotificationsAsync(int userId);
         public Task MarkAsReadAsync(int notificationId);
-        public Task<int> GetUnreadCountAsync(string userId);
+        public Task<int> GetUnreadCountAsync(int userId);
     }
 }

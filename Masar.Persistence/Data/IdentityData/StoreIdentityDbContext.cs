@@ -22,6 +22,7 @@ namespace Masar.Persistence.Data.IdentityData
             builder.Entity<ApplicationUser>().ToTable("Users");
             builder.Entity<IdentityRole>().ToTable("Roles");
             builder.Entity<IdentityUserRole<string>>().ToTable("UserRoles");
+
         }
     }
 }

@@ -18,7 +18,6 @@
     <ProjectReference Include="..\Masar.Domain\Masar.Domain.csproj" />
     <ProjectReference Include="..\Masar.Persistence\Masar.Persistence.csproj" />
     <ProjectReference Include="..\Masar.Presentation\Masar.Presentation.csproj" />
-    <ProjectReference Include="..\MVC\MVC.csproj" />
   </ItemGroup>
 
   <ItemGroup>

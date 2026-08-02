@@ -1,0 +1,59 @@
+﻿@model LoginDTO
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Login | Masar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link href="~/css/login-style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="header">
+            <div class="icon">
+                <img src="~/images/icon/caver.png" alt="Masar Logo">
+            </div>
+            <h1>Admin Portal</h1>
+            <p>Guided by Vision, Driven by Tech</p>
+        </div>
+
+        <div class="login-box">
+            <h2>LOGIN</h2>
+
+            <form id="loginForm" method="post" asp-action="Login">
+
+                <label asp-for="@Model.Email">Email Address</label>
+                <input asp-for="@Model.Email"
+                       id="email"
+                       type="email"
+                       placeholder="admin@masar.app"
+                       required />
+                <span asp-validation-for="Email" class="text-danger"></span>
+                <label asp-for="@Model.Password">Password</label>
+                <input type="password"
+                       id="password"
+                       asp-for="@Model.Password"
+                       placeholder="••••••••"
+                       required />
+                <span asp-validation-for="Password" class="text-danger"></span>
+                <button id="submitBtn" type="submit">Sign In</button>
+            </form>
+
+            <div class="footer-text">
+                MASAR ACCESSIBILITY SYSTEM © 2026
+            </div>
+        </div>
+
+    </div>
+    <partial name="_ValidationScriptsPartial" />
+    <script src="/js/script_Admin_login.js"></script>
+
+</body>
+</html>

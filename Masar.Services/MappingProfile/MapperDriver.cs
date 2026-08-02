@@ -35,6 +35,7 @@ namespace Masar.Services.MappingProfile
                     Country = src.Country,
                     Street = src.Street
                 }));
+            CreateMap<UpdateVehicleDetailsDTO, Driver>();
         }
     }
 }

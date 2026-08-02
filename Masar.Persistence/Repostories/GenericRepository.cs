@@ -5,8 +5,10 @@ using Microsoft.EntityFrameworkCore;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Linq.Expressions;
 using System.Text;
 using System.Threading.Tasks;
+using static System.Net.WebRequestMethods;
 
 namespace Masar.Persistence.Repostories
 {
@@ -23,12 +25,13 @@ namespace Masar.Persistence.Repostories
             => await _dbContext.Set<TEntity>().AddAsync(entity);
         public void Delete(TEntity entity) 
             => _dbContext.Set<TEntity>().Remove(entity);
-        public async Task<IEnumerable<TEntity>> GetAllAsync(Func<TEntity,bool>? func = null)
+        public async Task<IEnumerable<TEntity>> GetAllAsync(Expression<Func<TEntity, bool>>? filter = null)
         {
-            if(func is null)
+            if (filter is null)
+            {
                 return await _dbContext.Set<TEntity>().ToListAsync();
-            else 
-                return _dbContext.Set<TEntity>().Where(func).ToList();
+            }
+            return await _dbContext.Set<TEntity>().Where(filter).ToListAsync();
         }
 
         public async Task<IEnumerable<TEntity>> GetAllAsync(ISpecification<TEntity, TKey> specification)
@@ -46,5 +49,13 @@ namespace Masar.Persistence.Repostories
 
         public void Update(TEntity entity)
             =>_dbContext.Set<TEntity>().Update(entity);
+        public async Task<int> CountAsync(Expression<Func<TEntity, bool>>? filter = null)
+        {
+            if (filter == null)
+            {
+                return await _dbContext.Set<TEntity>().CountAsync();
+            }
+            return await _dbContext.Set<TEntity>().CountAsync(filter);
+        }
     }
 }

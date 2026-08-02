@@ -1,80 +1,100 @@
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.deps.json
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.dll
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.pdb
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.dll
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.dll
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.dll
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.pdb
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.pdb
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.pdb
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.AssemblyReference.cache
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfoInputs.cache
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfo.cs
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.CoreCompileInputs.cache
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Se.91A89828.Up2Date
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.dll
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\refint\Masar.Services.dll
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.pdb
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\ref\Masar.Services.dll
-C:\Users\lenovo\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.sourcelink.json
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.deps.json
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.dll
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.pdb
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.dll
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.dll
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.dll
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.pdb
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.pdb
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.pdb
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.AssemblyReference.cache
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.GeneratedMSBuildEditorConfig.editorconfig
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfoInputs.cache
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfo.cs
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.CoreCompileInputs.cache
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.sourcelink.json
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Se.91A89828.Up2Date
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.dll
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\refint\Masar.Services.dll
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.pdb
-D:\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\ref\Masar.Services.dll
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.deps.json
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.dll
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.pdb
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.dll
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.dll
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.dll
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.pdb
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.pdb
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.pdb
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.AssemblyReference.cache
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfoInputs.cache
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfo.cs
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.CoreCompileInputs.cache
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.sourcelink.json
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Se.91A89828.Up2Date
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.dll
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\refint\Masar.Services.dll
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.pdb
-C:\Users\maboy\Downloads\Masar (2) (4)\Masar (2)\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\ref\Masar.Services.dll
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.deps.json
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.dll
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.pdb
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.dll
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.dll
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.dll
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.pdb
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.pdb
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.pdb
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.AssemblyReference.cache
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfoInputs.cache
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfo.cs
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.CoreCompileInputs.cache
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.sourcelink.json
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Se.91A89828.Up2Date
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.dll
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\refint\Masar.Services.dll
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.pdb
-C:\Users\maboy\Desktop\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\ref\Masar.Services.dll
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.deps.json
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.dll
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.pdb
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.dll
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.dll
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.dll
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.pdb
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.pdb
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.pdb
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.AssemblyReference.cache
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfoInputs.cache
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfo.cs
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.CoreCompileInputs.cache
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.sourcelink.json
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Se.91A89828.Up2Date
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.dll
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\refint\Masar.Services.dll
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.pdb
+C:\Users\maboy\Pictures\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\ref\Masar.Services.dll
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.deps.json
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.dll
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.pdb
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.dll
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.dll
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.dll
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.pdb
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.pdb
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.pdb
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.AssemblyReference.cache
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfoInputs.cache
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfo.cs
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.CoreCompileInputs.cache
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.sourcelink.json
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Se.91A89828.Up2Date
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.dll
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\refint\Masar.Services.dll
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.pdb
+C:\Users\maboy\Documents\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\ref\Masar.Services.dll
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.deps.json
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.dll
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.pdb
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.dll
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.dll
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.dll
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.pdb
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.pdb
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.pdb
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.AssemblyReference.cache
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfoInputs.cache
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfo.cs
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.CoreCompileInputs.cache
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.sourcelink.json
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Se.91A89828.Up2Date
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.dll
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\refint\Masar.Services.dll
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.pdb
+C:\Users\maboy\Videos\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\ref\Masar.Services.dll
+C:\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.deps.json
+C:\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.dll
+C:\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.pdb
+C:\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.dll
+C:\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.dll
+C:\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.dll
+C:\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.pdb
+C:\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.pdb
+C:\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.pdb
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.AssemblyReference.cache
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfoInputs.cache
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfo.cs
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.CoreCompileInputs.cache
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.sourcelink.json
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Se.91A89828.Up2Date
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.dll
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\refint\Masar.Services.dll
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.pdb
+C:\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\ref\Masar.Services.dll
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.deps.json
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.dll
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services.pdb
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.dll
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.dll
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.dll
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Domain.pdb
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Services Abstraction.pdb
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\bin\Debug\net8.0\Masar.Shared.pdb
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.AssemblyReference.cache
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfoInputs.cache
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.AssemblyInfo.cs
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.csproj.CoreCompileInputs.cache
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.sourcelink.json
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Se.91A89828.Up2Date
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.dll
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\refint\Masar.Services.dll
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\Masar.Services.pdb
+C:\Users\maboy\Music\Masar\WebApplication1\Masar.Services\obj\Debug\net8.0\ref\Masar.Services.dll

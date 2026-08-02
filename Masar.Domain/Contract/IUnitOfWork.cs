@@ -9,8 +9,10 @@ namespace Masar.Domain.Contract
 {
     public interface IUnitOfWork
     {
+
         public IGenericRepository<TEntity,TKey> GetGenericRepository<TEntity,TKey>() where TEntity : BaseEntity<TKey>,new();
-        public INotificationRepository GetNotificationRepository { get; }
+        public INotificationRepository NotificationRepository { get; }
+        public ILiveSharedRepository LiveSharedRepository { get; }
         Task<int> SaveChangesAsync();
     }
 }

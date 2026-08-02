@@ -3,6 +3,7 @@ using Masar.Domain.Enums;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -21,7 +22,6 @@ namespace Masar.Domain.Entities
         public NotificationType Type { get; set; }
 
         public string? TargetId { get; set; }
-        public string ReceiverId { get; set; } = default!;
-        public virtual ApplicationUser Receiver { get; set; } = null!;
+        public int ReceiverId { get; set; } = default!;
     }
 }

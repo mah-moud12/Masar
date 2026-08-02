@@ -33,12 +33,7 @@ namespace Masar.Presentation.Controllers
             var drivers = await _driverServices.GetDriverDetailsAsync(id);
             return Ok(drivers);
         }
-        [HttpPost]
-        public async Task<ActionResult<bool>> AddDriver(CreateDriverDTO createDTO)
-        {
-            var driver = await _driverServices.AddDriverAsync(createDTO);
-            return Ok(driver);
-        }
+       
         [HttpPut("{id}")]
         public async Task<ActionResult<bool>> UpdateDriver(int id, DriverUpdateViewModelDTO driverDTO)
         {

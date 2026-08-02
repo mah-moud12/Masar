@@ -1,12 +1,6 @@
 ﻿using Masar.Domain.Entities;
 using Microsoft.EntityFrameworkCore;
-using Microsoft.EntityFrameworkCore.Metadata;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace Masar.Persistence.Data.Configurations
 {
@@ -15,6 +9,7 @@ namespace Masar.Persistence.Data.Configurations
         new public void Configure(EntityTypeBuilder<EndUser> builder)
         {
             base.Configure(builder);
+
             builder.HasKey(X => X.Id);
             builder.Property(X => X.Id)
                    .HasColumnName("EndUser_Id");
@@ -31,9 +26,9 @@ namespace Masar.Persistence.Data.Configurations
                    .WithOne(X => X.EndUser)
                    .HasForeignKey(X => X.EndUser_Id);
 
-            builder.HasOne(X => X.Driver_EndUser)
+            builder.HasMany(X => X.DriverRequests)
                    .WithOne(X => X.EndUser)
-                   .HasForeignKey<Driver_EndUser>(X => X.EndUser_Id);
+                   .HasForeignKey(X => X.EndUserId);
         }
     }
 }

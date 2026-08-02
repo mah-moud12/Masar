@@ -1,0 +1,215 @@
+﻿@using Masar.Shared.DTOs
+@model DriverRequestDTO
+@{
+    ViewData["Title"] = "Driver Details";
+    Layout = "_LayoutDashboard";
+}
+
+@section Styles {
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="~/css/style_Driver_Details.css">
+}
+
+<div class="driver-details-wrapper">
+    <div class="details-header">
+        <h1>Driver Request Details</h1>
+        <div class="header-badges">
+            <span class="badge status-badge">Status: @Model.Status.ToString()</span>
+            <span class="badge date-badge">Submitted: @Model.CreatedAt.ToString("yyyy-MM-dd HH:mm")</span>
+        </div>
+    </div>
+
+    <div class="tabs-container">
+        <button class="tab-button active" onclick="switchTab(event, 'basic-info')">Basic Information</button>
+        <button class="tab-button" onclick="switchTab(event, 'documents')">Documents & Photos</button>
+    </div>
+
+    <div id="basic-info" class="tab-content" style="display: block;">
+        <h2 class="section-title">Personal Details</h2>
+        <div class="data-grid">
+            <div class="data-group">
+                <label>Full Name</label>
+                <div class="data-value">@Model.FullName</div>
+            </div>
+            <div class="data-group">
+                <label>Email Address</label>
+                <div class="data-value">@Model.Email</div>
+            </div>
+            <div class="data-group">
+                <label>Phone Number</label>
+                <div class="data-value">@Model.Phone</div>
+            </div>
+            <div class="data-group">
+                <label>Date of Birth</label>
+                <div class="data-value">@Model.DateOfBirth.ToString("yyyy-MM-dd")</div>
+            </div>
+            <div class="data-group">
+                <label>Country</label>
+                <div class="data-value">@Model.Country</div>
+            </div>
+            <div class="data-group">
+                <label>City</label>
+                <div class="data-value">@Model.City</div>
+            </div>
+            <div class="data-group">
+                <label>Street</label>
+                <div class="data-value">@Model.Street</div>
+            </div>
+            <div class="data-group">
+                <label>Driving Experience</label>
+                <div class="data-value">@Model.DrivingExperience</div>
+            </div>
+        </div>
+
+        <h2 class="section-title" style="margin-top: 30px;">Vehicle and License Details</h2>
+        <div class="data-grid">
+            <div class="data-group">
+                <label>Vehicle Type</label>
+                <div class="data-value">@Model.VehicleType.ToString()</div>
+            </div>
+            <div class="data-group">
+                <label>Car Model</label>
+                <div class="data-value">@(string.IsNullOrEmpty(Model.ModelCar) ? "N/A" : Model.ModelCar)</div>
+            </div>
+            <div class="data-group">
+                <label>License Plate</label>
+                <div class="data-value">@(string.IsNullOrEmpty(Model.LicensePlate) ? "N/A" : Model.LicensePlate)</div>
+            </div>
+            <div class="data-group">
+                <label>Manufacturing Year</label>
+                <div class="data-value">@Model.YearModel</div>
+            </div>
+            <div class="data-group">
+                <label>Driver's License Number</label>
+                <div class="data-value">@Model.Licences</div>
+            </div>
+            <div class="data-group">
+                <label>License Expiration Year</label>
+                <div class="data-value">@Model.ExpireYear</div>
+            </div>
+        </div>
+    </div>
+
+    <div id="documents" class="tab-content" style="display: none;">
+        <h2 class="section-title">Uploaded Documents</h2>
+        <div class="documents-grid">
+
+            <div class="document-card">
+                <label>Personal Photo</label>
+                @if (!string.IsNullOrEmpty(Model.PersonalPhoto))
+                {
+                    <img src="@Model.PersonalPhoto" alt="Personal Photo" class="doc-image" />
+                    <a href="@Model.PersonalPhoto" target="_blank" class="doc-link">View Full Size</a>
+                }
+                else
+                {
+                    <div class="no-doc">Not Provided</div>
+                }
+            </div>
+
+            <div class="document-card">
+                <label>Drug Test Photo</label>
+                @if (!string.IsNullOrEmpty(Model.DrugTestPhoto))
+                {
+                    <img src="@Model.DrugTestPhoto" alt="Drug Test" class="doc-image" />
+                    <a href="@Model.DrugTestPhoto" target="_blank" class="doc-link">View / Download</a>
+                }
+                else
+                {
+                    <div class="no-doc">Not Provided</div>
+                }
+            </div>
+
+            <div class="document-card">
+                <label>National ID Photo</label>
+                @if (!string.IsNullOrEmpty(Model.NationalId))
+                {
+                    <img src="@Model.NationalId" alt="National ID" class="doc-image" />
+                    <a href="@Model.NationalId" target="_blank" class="doc-link">View / Download</a>
+                }
+                else
+                {
+                    <div class="no-doc">Not Provided</div>
+                }
+            </div>
+
+            <div class="document-card">
+                <label>Criminal Record</label>
+                @if (!string.IsNullOrEmpty(Model.CriminalRecord))
+                {
+                    <img src="@Model.CriminalRecord" alt="Criminal Record" class="doc-image" />
+                    <a href="@Model.CriminalRecord" target="_blank" class="doc-link">View / Download</a>
+                }
+                else
+                {
+                    <div class="no-doc">Not Provided</div>
+                }
+            </div>
+
+            <div class="document-card">
+                <label>Driver's License Photo</label>
+                @if (!string.IsNullOrEmpty(Model.DriveLicensePhoto))
+                {
+                    <img src="@Model.DriveLicensePhoto" alt="Driver's License" class="doc-image" />
+                    <a href="@Model.DriveLicensePhoto" target="_blank" class="doc-link">View Full Size</a>
+                }
+                else
+                {
+                    <div class="no-doc">Not Provided</div>
+                }
+            </div>
+
+            <div class="document-card">
+                <label>Car Photo</label>
+                @if (!string.IsNullOrEmpty(Model.PhotoCar))
+                {
+                    <img src="@Model.PhotoCar" alt="Car" class="doc-image" />
+                    <a href="@Model.PhotoCar" target="_blank" class="doc-link">View Full Size</a>
+                }
+                else
+                {
+                    <div class="no-doc">Not Provided</div>
+                }
+            </div>
+
+            <div class="document-card">
+                <label>Car License Photo</label>
+                @if (!string.IsNullOrEmpty(Model.CarLicensePhoto))
+                {
+                    <img src="@Model.CarLicensePhoto" alt="Car License" class="doc-image" />
+                    <a href="@Model.CarLicensePhoto" target="_blank" class="doc-link">View Full Size</a>
+                }
+                else
+                {
+                    <div class="no-doc">Not Provided</div>
+                }
+            </div>
+
+        </div>
+    </div>
+
+    <div class="actions-footer">
+        <a asp-controller="ApplicationDriver" asp-action="Index" class="btn-back">Back to Requests</a>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function switchTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].style.display = "none";
+            }
+
+            tablinks = document.getElementsByClassName("tab-button");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(" active", "");
+            }
+
+            document.getElementById(tabName).style.display = "block";
+            evt.currentTarget.className += " active";
+        }
+    </script>
+}

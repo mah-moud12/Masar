@@ -25,6 +25,7 @@ namespace Masar.Domain.Entities
 
         #region EndUser - Caregiver
         public ICollection<LiveShared>? Caregivers { get; set; }
+        public ICollection<CaregiverInvite>? CaregiverInvites { get; set; }
         #endregion
 
         #region EndUser - Report
@@ -35,14 +36,10 @@ namespace Masar.Domain.Entities
         public ICollection<User_Emergancy> User_Emergancies { get; set; } = null!;
         #endregion
 
-        #region EndUser - Notification
-        public ICollection<Notification>? Notifications { get; set; }
-
-        #endregion
 
         #region EndUser - Driver
 
-        public Driver_EndUser? Driver_EndUser { get; set; }
+        public ICollection<Trip> DriverRequests { get; set; } = new List<Trip>();
         #endregion
         #endregion
     }

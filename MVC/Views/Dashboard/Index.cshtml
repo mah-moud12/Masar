@@ -1,0 +1,76 @@
+﻿@{
+    ViewData["Title"] = "Dashboard Overview";
+}
+@{
+    Layout = "_LayoutDashboard";
+}
+
+@{
+    var countOfEndUser = ViewBag.CountOfEndUsers;
+    var countOfTrips = ViewBag.CountOfTrips;
+}
+<header>
+    <h1>Dashboard</h1>
+    <p>Overview of Masar system</p>
+</header>
+
+<section class="stats-grid">
+    <div class="card">
+        <div class="card-info"><span>Total Users</span><h3>@countOfEndUser</h3></div>
+        <div class="icon-box green-bg"><img src="~/images/icon/users.png" alt=""></div>
+    </div>
+    <div class="card">
+        <div class="card-info"><span>Today's Trips</span><h3>@countOfTrips</h3></div>
+        <div class="icon-box green-bg"><img src="~/images/icon/Trips.png" alt=""></div>
+    </div>
+</section>
+
+<section class="chart-container">
+    <h3>Usage Statistics</h3>
+    <div class="chart-wrapper"><canvas id="usageChart"></canvas></div>
+</section>
+
+<section class="bottom-grid">
+    <div class="panel">
+        <h3>Recent Activities</h3>
+        <div class="list-item"><span>New user registered</span> <small>5m ago</small></div>
+    </div>
+    <div class="panel">
+        <h3>System Alerts</h3>
+        <div class="alert red">● 3 reports need review</div>
+    </div>
+</section>
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const ctx = document.getElementById('usageChart');
+            if (ctx) {
+                new Chart(ctx, {
+                    type: 'line',
+                    data: {
+                        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul'],
+                        datasets: [{
+                            label: 'System Usage',
+                            data: [10, 25, 45, 30, 60, 75, 95],
+                            borderColor: '#198754',
+                            backgroundColor: 'rgba(25, 135, 84, 0.1)',
+                            borderWidth: 2,
+                            tension: 0.4,
+                            fill: true
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            y: {
+                                beginAtZero: true
+                            }
+                        }
+                    }
+                });
+            }
+        });
+    </script>
+}

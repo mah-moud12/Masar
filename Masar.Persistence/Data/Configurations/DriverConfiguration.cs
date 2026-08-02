@@ -23,10 +23,6 @@ namespace Masar.Persistence.Data.Configurations
             builder.Property(X => X.LicensePlate)
                    .HasMaxLength(50);
 
-
-            builder.HasOne(X => X.Driver_EndUser)
-                   .WithOne(X => X.Driver)
-                   .HasForeignKey<Driver_EndUser>(X => X.Driver_Id);
         }
     }
 }
